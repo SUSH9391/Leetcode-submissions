@@ -1,6 +1,6 @@
 # Math
 
-**Problems solved:** 61
+**Problems solved:** 62
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -27,6 +27,7 @@
 | 923 | [Super Egg Drop](../leetcode-solutions/0923-super-egg-drop) | Hard |
 | 1014 | [K Closest Points to Origin](../leetcode-solutions/1014-k-closest-points-to-origin) | Medium |
 | 1146 | [Greatest Common Divisor of Strings](../leetcode-solutions/1146-greatest-common-divisor-of-strings) | Easy |
+| 1201 | [Ugly Number III](../leetcode-solutions/1201-ugly-number-iii) | Medium |
 | 1446 | [Angle Between Hands of a Clock](../leetcode-solutions/1446-angle-between-hands-of-a-clock) | Medium |
 | 1522 | [Stone Game III](../leetcode-solutions/1522-stone-game-iii) | Hard |
 | 1685 | [Stone Game V](../leetcode-solutions/1685-stone-game-v) | Hard |

@@ -4,12 +4,12 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 
 ## Progress
 
-**Total indexed:** 335
+**Total indexed:** 336
 
 | Difficulty | Solved |
 |---|---:|
 | Easy | 105 |
-| Medium | 180 |
+| Medium | 181 |
 | Hard | 50 |
 
 ## Topics
@@ -18,14 +18,14 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 |---|---:|
 | [Array](leetcode-topics/array.md) | 192 |
 | [String](leetcode-topics/string.md) | 78 |
-| [Math](leetcode-topics/math.md) | 61 |
+| [Math](leetcode-topics/math.md) | 62 |
 | [Hash Table](leetcode-topics/hash-table.md) | 58 |
 | [Dynamic Programming](leetcode-topics/dynamic-programming.md) | 57 |
 | [Sorting](leetcode-topics/sorting.md) | 45 |
 | [Two Pointers](leetcode-topics/two-pointers.md) | 40 |
+| [Binary Search](leetcode-topics/binary-search.md) | 34 |
 | [Depth-First Search](leetcode-topics/depth-first-search.md) | 34 |
 | [Greedy](leetcode-topics/greedy.md) | 34 |
-| [Binary Search](leetcode-topics/binary-search.md) | 33 |
 | [Breadth-First Search](leetcode-topics/breadth-first-search.md) | 30 |
 | [Stack](leetcode-topics/stack.md) | 27 |
 | [Matrix](leetcode-topics/matrix.md) | 24 |
@@ -44,17 +44,17 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 | [Enumeration](leetcode-topics/enumeration.md) | 12 |
 | [Divide and Conquer](leetcode-topics/divide-and-conquer.md) | 11 |
 | [Bracket Sequences](leetcode-topics/bracket-sequences.md) | 10 |
-| [Number Theory](leetcode-topics/number-theory.md) | 8 |
+| [Number Theory](leetcode-topics/number-theory.md) | 9 |
 | [Monotonic Stack](leetcode-topics/monotonic-stack.md) | 7 |
 | [Recursion](leetcode-topics/recursion.md) | 7 |
+| [Combinatorics](leetcode-topics/combinatorics.md) | 6 |
 | [Segment Tree](leetcode-topics/segment-tree.md) | 6 |
-| [Combinatorics](leetcode-topics/combinatorics.md) | 5 |
 | [Design](leetcode-topics/design.md) | 5 |
+| [Euclidean Algorithm](leetcode-topics/euclidean-algorithm.md) | 5 |
+| [Greatest Common Divisor](leetcode-topics/greatest-common-divisor.md) | 5 |
 | [Shortest Path](leetcode-topics/shortest-path.md) | 5 |
-| [Euclidean Algorithm](leetcode-topics/euclidean-algorithm.md) | 4 |
 | [Game Theory](leetcode-topics/game-theory.md) | 4 |
 | [Geometry](leetcode-topics/geometry.md) | 4 |
-| [Greatest Common Divisor](leetcode-topics/greatest-common-divisor.md) | 4 |
 | [Minimax](leetcode-topics/minimax.md) | 4 |
 | [Trie](leetcode-topics/trie.md) | 4 |
 | [Binary Search Tree](leetcode-topics/binary-search-tree.md) | 3 |
@@ -89,9 +89,11 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 | [Doubly-Linked List](leetcode-topics/doubly-linked-list.md) | 1 |
 | [Eulerian Circuit](leetcode-topics/eulerian-circuit.md) | 1 |
 | [Eulerian Path](leetcode-topics/eulerian-path.md) | 1 |
+| [Inclusion-Exclusion Principle](leetcode-topics/inclusion-exclusion-principle.md) | 1 |
 | [K-D Tree](leetcode-topics/k-d-tree.md) | 1 |
 | [Knuth–Morris–Pratt Algorithm](leetcode-topics/knuth-morris-pratt-algorithm.md) | 1 |
 | [Kruskal's Algorithm](leetcode-topics/kruskal-s-algorithm.md) | 1 |
+| [Least Common Multiple](leetcode-topics/least-common-multiple.md) | 1 |
 | [Longest Common Subsequence](leetcode-topics/longest-common-subsequence.md) | 1 |
 | [Lowest Common Ancestor](leetcode-topics/lowest-common-ancestor.md) | 1 |
 | [Manacher](leetcode-topics/manacher.md) | 1 |
