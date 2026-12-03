@@ -1,6 +1,6 @@
 # String
 
-**Problems solved:** 78
+**Problems solved:** 79
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -50,6 +50,7 @@
 | 1111 | [Maximum Nesting Depth of Two Valid Parentheses Strings](../leetcode-solutions/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) | Medium |
 | 1146 | [Greatest Common Divisor of Strings](../leetcode-solutions/1146-greatest-common-divisor-of-strings) | Easy |
 | 1159 | [Smallest Subsequence of Distinct Characters](../leetcode-solutions/1159-smallest-subsequence-of-distinct-characters) | Medium |
+| 1202 | [Smallest String With Swaps](../leetcode-solutions/1202-smallest-string-with-swaps) | Medium |
 | 1250 | [Longest Common Subsequence](../leetcode-solutions/1250-longest-common-subsequence) | Medium |
 | 1298 | [Reverse Substrings Between Each Pair of Parentheses](../leetcode-solutions/1298-reverse-substrings-between-each-pair-of-parentheses) | Medium |
 | 1443 | [Minimum Distance to Type a Word Using Two Fingers](../leetcode-solutions/1443-minimum-distance-to-type-a-word-using-two-fingers) | Hard |

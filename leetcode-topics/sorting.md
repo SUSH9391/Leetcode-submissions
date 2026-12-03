@@ -1,6 +1,6 @@
 # Sorting
 
-**Problems solved:** 45
+**Problems solved:** 46
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -24,6 +24,7 @@
 | 876 | [Hand of Straights](../leetcode-solutions/0876-hand-of-straights) | Medium |
 | 883 | [Car Fleet](../leetcode-solutions/0883-car-fleet) | Medium |
 | 1014 | [K Closest Points to Origin](../leetcode-solutions/1014-k-closest-points-to-origin) | Medium |
+| 1202 | [Smallest String With Swaps](../leetcode-solutions/1202-smallest-string-with-swaps) | Medium |
 | 1222 | [Remove Covered Intervals](../leetcode-solutions/1222-remove-covered-intervals) | Medium |
 | 1256 | [Rank Transform of an Array](../leetcode-solutions/1256-rank-transform-of-an-array) | Easy |
 | 1385 | [Find the Distance Value Between Two Arrays](../leetcode-solutions/1385-find-the-distance-value-between-two-arrays) | Easy |

@@ -1,6 +1,6 @@
 # Array
 
-**Problems solved:** 192
+**Problems solved:** 193
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -48,8 +48,8 @@
 | 152 | [Maximum Product Subarray](../leetcode-solutions/0152-maximum-product-subarray) | Medium |
 | 153 | [Find Minimum in Rotated Sorted Array](../leetcode-solutions/0153-find-minimum-in-rotated-sorted-array) | Medium |
 | 154 | [Find Minimum in Rotated Sorted Array II](../leetcode-solutions/0154-find-minimum-in-rotated-sorted-array-ii) | Hard |
-| 167 | [Two Sum II - Input Array Is Sorted](../leetcode-solutions/0167-two-sum-ii---input-array-is-sorted) | Medium |
 | 167 | [Two Sum II - Input Array Is Sorted](../leetcode-solutions/0167-two-sum-ii-input-array-is-sorted) | Medium |
+| 167 | [Two Sum II - Input Array Is Sorted](../leetcode-solutions/0167-two-sum-ii---input-array-is-sorted) | Medium |
 | 169 | [Majority Element](../leetcode-solutions/0169-majority-element) | Easy |
 | 198 | [House Robber](../leetcode-solutions/0198-house-robber) | Medium |
 | 200 | [Number of Islands](../leetcode-solutions/0200-number-of-islands) | Medium |
@@ -96,6 +96,7 @@
 | 1014 | [K Closest Points to Origin](../leetcode-solutions/1014-k-closest-points-to-origin) | Medium |
 | 1036 | [Rotting Oranges](../leetcode-solutions/1036-rotting-oranges) | Medium |
 | 1127 | [Last Stone Weight](../leetcode-solutions/1127-last-stone-weight) | Easy |
+| 1202 | [Smallest String With Swaps](../leetcode-solutions/1202-smallest-string-with-swaps) | Medium |
 | 1222 | [Remove Covered Intervals](../leetcode-solutions/1222-remove-covered-intervals) | Medium |
 | 1234 | [Number of Paths with Max Score](../leetcode-solutions/1234-number-of-paths-with-max-score) | Hard |
 | 1256 | [Rank Transform of an Array](../leetcode-solutions/1256-rank-transform-of-an-array) | Easy |

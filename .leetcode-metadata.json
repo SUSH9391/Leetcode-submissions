@@ -379,6 +379,42 @@
       }
     ]
   },
+  "1202": {
+    "difficulty": "Medium",
+    "id": 1202,
+    "slug": "smallest-string-with-swaps",
+    "title": "Smallest String With Swaps",
+    "topics": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      },
+      {
+        "name": "Union-Find",
+        "slug": "union-find"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      }
+    ]
+  },
   "121": {
     "difficulty": "Easy",
     "id": 121,

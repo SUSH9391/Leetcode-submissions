@@ -4,29 +4,29 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 
 ## Progress
 
-**Total indexed:** 336
+**Total indexed:** 337
 
 | Difficulty | Solved |
 |---|---:|
 | Easy | 105 |
-| Medium | 181 |
+| Medium | 182 |
 | Hard | 50 |
 
 ## Topics
 
 | Topic | Problems |
 |---|---:|
-| [Array](leetcode-topics/array.md) | 192 |
-| [String](leetcode-topics/string.md) | 78 |
+| [Array](leetcode-topics/array.md) | 193 |
+| [String](leetcode-topics/string.md) | 79 |
 | [Math](leetcode-topics/math.md) | 62 |
-| [Hash Table](leetcode-topics/hash-table.md) | 58 |
+| [Hash Table](leetcode-topics/hash-table.md) | 59 |
 | [Dynamic Programming](leetcode-topics/dynamic-programming.md) | 57 |
-| [Sorting](leetcode-topics/sorting.md) | 45 |
+| [Sorting](leetcode-topics/sorting.md) | 46 |
 | [Two Pointers](leetcode-topics/two-pointers.md) | 40 |
+| [Depth-First Search](leetcode-topics/depth-first-search.md) | 35 |
 | [Binary Search](leetcode-topics/binary-search.md) | 34 |
-| [Depth-First Search](leetcode-topics/depth-first-search.md) | 34 |
 | [Greedy](leetcode-topics/greedy.md) | 34 |
-| [Breadth-First Search](leetcode-topics/breadth-first-search.md) | 30 |
+| [Breadth-First Search](leetcode-topics/breadth-first-search.md) | 31 |
 | [Stack](leetcode-topics/stack.md) | 27 |
 | [Matrix](leetcode-topics/matrix.md) | 24 |
 | [Heap (Priority Queue)](leetcode-topics/heap-priority-queue.md) | 20 |
@@ -34,9 +34,9 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 | [Bit Manipulation](leetcode-topics/bit-manipulation.md) | 17 |
 | [Simulation](leetcode-topics/simulation.md) | 17 |
 | [Binary Tree](leetcode-topics/binary-tree.md) | 16 |
+| [Union-Find](leetcode-topics/union-find.md) | 16 |
 | [Graph Theory](leetcode-topics/graph-theory.md) | 15 |
 | [Prefix Sum](leetcode-topics/prefix-sum.md) | 15 |
-| [Union-Find](leetcode-topics/union-find.md) | 15 |
 | [Linked List](leetcode-topics/linked-list.md) | 14 |
 | [Sliding Window](leetcode-topics/sliding-window.md) | 14 |
 | [Backtracking](leetcode-topics/backtracking.md) | 12 |

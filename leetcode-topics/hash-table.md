@@ -1,6 +1,6 @@
 # Hash Table
 
-**Problems solved:** 58
+**Problems solved:** 59
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -31,6 +31,7 @@
 | 645 | [Set Mismatch](../leetcode-solutions/0645-set-mismatch) | Easy |
 | 768 | [Partition Labels](../leetcode-solutions/0768-partition-labels) | Medium |
 | 876 | [Hand of Straights](../leetcode-solutions/0876-hand-of-straights) | Medium |
+| 1202 | [Smallest String With Swaps](../leetcode-solutions/1202-smallest-string-with-swaps) | Medium |
 | 1256 | [Rank Transform of an Array](../leetcode-solutions/1256-rank-transform-of-an-array) | Easy |
 | 1447 | [Jump Game IV](../leetcode-solutions/1447-jump-game-iv) | Hard |
 | 1460 | [Number of Substrings Containing All Three Characters](../leetcode-solutions/1460-number-of-substrings-containing-all-three-characters) | Medium |
