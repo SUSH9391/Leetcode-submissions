@@ -1,6 +1,6 @@
 # Breadth-First Search
 
-**Problems solved:** 31
+**Problems solved:** 32
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -25,6 +25,7 @@
 | 803 | [Cheapest Flights Within K Stops](../leetcode-solutions/0803-cheapest-flights-within-k-stops) | Medium |
 | 1036 | [Rotting Oranges](../leetcode-solutions/1036-rotting-oranges) | Medium |
 | 1202 | [Smallest String With Swaps](../leetcode-solutions/1202-smallest-string-with-swaps) | Medium |
+| 1203 | [Sort Items by Groups Respecting Dependencies](../leetcode-solutions/1203-sort-items-by-groups-respecting-dependencies) | Hard |
 | 1267 | [Count Servers that Communicate](../leetcode-solutions/1267-count-servers-that-communicate) | Medium |
 | 1428 | [Jump Game III](../leetcode-solutions/1428-jump-game-iii) | Medium |
 | 1447 | [Jump Game IV](../leetcode-solutions/1447-jump-game-iv) | Hard |

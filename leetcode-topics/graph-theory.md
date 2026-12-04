@@ -1,6 +1,6 @@
 # Graph Theory
 
-**Problems solved:** 15
+**Problems solved:** 16
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -11,6 +11,7 @@
 | 744 | [Network Delay Time](../leetcode-solutions/0744-network-delay-time) | Medium |
 | 803 | [Cheapest Flights Within K Stops](../leetcode-solutions/0803-cheapest-flights-within-k-stops) | Medium |
 | 918 | [Reachable Nodes In Subdivided Graph](../leetcode-solutions/0918-reachable-nodes-in-subdivided-graph) | Hard |
+| 1203 | [Sort Items by Groups Respecting Dependencies](../leetcode-solutions/1203-sort-items-by-groups-respecting-dependencies) | Hard |
 | 1706 | [Min Cost to Connect All Points](../leetcode-solutions/1706-min-cost-to-connect-all-points) | Medium |
 | 2582 | [Minimum Score of a Path Between Two Cities](../leetcode-solutions/2582-minimum-score-of-a-path-between-two-cities) | Medium |
 | 2793 | [Count the Number of Complete Components](../leetcode-solutions/2793-count-the-number-of-complete-components) | Medium |

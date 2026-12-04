@@ -1,6 +1,6 @@
 # Depth-First Search
 
-**Problems solved:** 35
+**Problems solved:** 36
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -30,6 +30,7 @@
 | 794 | [Swim in Rising Water](../leetcode-solutions/0794-swim-in-rising-water) | Hard |
 | 803 | [Cheapest Flights Within K Stops](../leetcode-solutions/0803-cheapest-flights-within-k-stops) | Medium |
 | 1202 | [Smallest String With Swaps](../leetcode-solutions/1202-smallest-string-with-swaps) | Medium |
+| 1203 | [Sort Items by Groups Respecting Dependencies](../leetcode-solutions/1203-sort-items-by-groups-respecting-dependencies) | Hard |
 | 1267 | [Count Servers that Communicate](../leetcode-solutions/1267-count-servers-that-communicate) | Medium |
 | 1428 | [Jump Game III](../leetcode-solutions/1428-jump-game-iii) | Medium |
 | 1507 | [Check if There is a Valid Path in a Grid](../leetcode-solutions/1507-check-if-there-is-a-valid-path-in-a-grid) | Medium |

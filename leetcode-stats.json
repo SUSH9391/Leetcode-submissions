@@ -1,9 +1,9 @@
 {
-  "total_indexed": 337,
+  "total_indexed": 338,
   "difficulty": {
     "Easy": 105,
     "Medium": 182,
-    "Hard": 50
+    "Hard": 51
   },
   "topics": {
     "Array": 193,
@@ -37,11 +37,11 @@
     "Bit Manipulation": 17,
     "Newton's Method": 1,
     "Memoization": 2,
-    "Depth-First Search": 35,
+    "Depth-First Search": 36,
     "Range Minimum/Maximum Query": 1,
     "Tree": 18,
     "Binary Tree": 16,
-    "Breadth-First Search": 31,
+    "Breadth-First Search": 32,
     "DP on Trees": 3,
     "Bidirectional Search": 1,
     "Union-Find": 16,
@@ -57,9 +57,9 @@
     "Primality Test": 1,
     "Sieve Theory": 1,
     "Prime Number Sieve": 1,
-    "Graph Theory": 15,
-    "Topological Sort": 3,
-    "Directed Acyclic Graph": 1,
+    "Graph Theory": 16,
+    "Topological Sort": 4,
+    "Directed Acyclic Graph": 2,
     "Heap (Priority Queue)": 20,
     "Quickselect": 3,
     "Binary Search Tree": 3,

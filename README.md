@@ -4,13 +4,13 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 
 ## Progress
 
-**Total indexed:** 337
+**Total indexed:** 338
 
 | Difficulty | Solved |
 |---|---:|
 | Easy | 105 |
 | Medium | 182 |
-| Hard | 50 |
+| Hard | 51 |
 
 ## Topics
 
@@ -23,10 +23,10 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 | [Dynamic Programming](leetcode-topics/dynamic-programming.md) | 57 |
 | [Sorting](leetcode-topics/sorting.md) | 46 |
 | [Two Pointers](leetcode-topics/two-pointers.md) | 40 |
-| [Depth-First Search](leetcode-topics/depth-first-search.md) | 35 |
+| [Depth-First Search](leetcode-topics/depth-first-search.md) | 36 |
 | [Binary Search](leetcode-topics/binary-search.md) | 34 |
 | [Greedy](leetcode-topics/greedy.md) | 34 |
-| [Breadth-First Search](leetcode-topics/breadth-first-search.md) | 31 |
+| [Breadth-First Search](leetcode-topics/breadth-first-search.md) | 32 |
 | [Stack](leetcode-topics/stack.md) | 27 |
 | [Matrix](leetcode-topics/matrix.md) | 24 |
 | [Heap (Priority Queue)](leetcode-topics/heap-priority-queue.md) | 20 |
@@ -34,8 +34,8 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 | [Bit Manipulation](leetcode-topics/bit-manipulation.md) | 17 |
 | [Simulation](leetcode-topics/simulation.md) | 17 |
 | [Binary Tree](leetcode-topics/binary-tree.md) | 16 |
+| [Graph Theory](leetcode-topics/graph-theory.md) | 16 |
 | [Union-Find](leetcode-topics/union-find.md) | 16 |
-| [Graph Theory](leetcode-topics/graph-theory.md) | 15 |
 | [Prefix Sum](leetcode-topics/prefix-sum.md) | 15 |
 | [Linked List](leetcode-topics/linked-list.md) | 14 |
 | [Sliding Window](leetcode-topics/sliding-window.md) | 14 |
@@ -56,18 +56,19 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 | [Game Theory](leetcode-topics/game-theory.md) | 4 |
 | [Geometry](leetcode-topics/geometry.md) | 4 |
 | [Minimax](leetcode-topics/minimax.md) | 4 |
+| [Topological Sort](leetcode-topics/topological-sort.md) | 4 |
 | [Trie](leetcode-topics/trie.md) | 4 |
 | [Binary Search Tree](leetcode-topics/binary-search-tree.md) | 3 |
 | [Dijkstra's Algorithm](leetcode-topics/dijkstra-s-algorithm.md) | 3 |
 | [DP on Trees](leetcode-topics/dp-on-trees.md) | 3 |
 | [Knapsack Problem](leetcode-topics/knapsack-problem.md) | 3 |
 | [Quickselect](leetcode-topics/quickselect.md) | 3 |
-| [Topological Sort](leetcode-topics/topological-sort.md) | 3 |
 | [Zero-Sum Game](leetcode-topics/zero-sum-game.md) | 3 |
 | [0-1 Knapsack](leetcode-topics/0-1-knapsack.md) | 2 |
 | [Boyer–Moore Majority Vote Algorithm](leetcode-topics/boyer-moore-majority-vote-algorithm.md) | 2 |
 | [Counting Sort](leetcode-topics/counting-sort.md) | 2 |
 | [Data Stream](leetcode-topics/data-stream.md) | 2 |
+| [Directed Acyclic Graph](leetcode-topics/directed-acyclic-graph.md) | 2 |
 | [Floyd's Cycle Finding Algorithm](leetcode-topics/floyd-s-cycle-finding-algorithm.md) | 2 |
 | [Longest Increasing Subsequence](leetcode-topics/longest-increasing-subsequence.md) | 2 |
 | [Memoization](leetcode-topics/memoization.md) | 2 |
@@ -85,7 +86,6 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 | [Brute-Force Search](leetcode-topics/brute-force-search.md) | 1 |
 | [Bucket Sort](leetcode-topics/bucket-sort.md) | 1 |
 | [Complete Knapsack](leetcode-topics/complete-knapsack.md) | 1 |
-| [Directed Acyclic Graph](leetcode-topics/directed-acyclic-graph.md) | 1 |
 | [Doubly-Linked List](leetcode-topics/doubly-linked-list.md) | 1 |
 | [Eulerian Circuit](leetcode-topics/eulerian-circuit.md) | 1 |
 | [Eulerian Path](leetcode-topics/eulerian-path.md) | 1 |
