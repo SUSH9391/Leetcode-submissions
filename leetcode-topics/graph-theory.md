@@ -1,6 +1,6 @@
 # Graph Theory
 
-**Problems solved:** 16
+**Problems solved:** 15
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -16,7 +16,6 @@
 | 2582 | [Minimum Score of a Path Between Two Cities](../leetcode-solutions/2582-minimum-score-of-a-path-between-two-cities) | Medium |
 | 2793 | [Count the Number of Complete Components](../leetcode-solutions/2793-count-the-number-of-complete-components) | Medium |
 | 3558 | [Find a Safe Walk Through a Grid](../leetcode-solutions/3558-find-a-safe-walk-through-a-grid) | Medium |
-| 3561 | [Remove Methods From Project](../leetcode-solutions/3561-remove-methods-from-project) | Medium |
 | 3838 | [Path Existence Queries in a Graph I](../leetcode-solutions/3838-path-existence-queries-in-a-graph-i) | Medium |
 | 3852 | [Path Existence Queries in a Graph II](../leetcode-solutions/3852-path-existence-queries-in-a-graph-ii) | Hard |
 | 3919 | [Network Recovery Pathways](../leetcode-solutions/3919-network-recovery-pathways) | Hard |

@@ -4,12 +4,12 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 
 ## Progress
 
-**Total indexed:** 338
+**Total indexed:** 340
 
 | Difficulty | Solved |
 |---|---:|
-| Easy | 105 |
-| Medium | 182 |
+| Easy | 106 |
+| Medium | 183 |
 | Hard | 51 |
 
 ## Topics
@@ -17,25 +17,25 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 | Topic | Problems |
 |---|---:|
 | [Array](leetcode-topics/array.md) | 193 |
-| [String](leetcode-topics/string.md) | 79 |
+| [String](leetcode-topics/string.md) | 82 |
 | [Math](leetcode-topics/math.md) | 62 |
 | [Hash Table](leetcode-topics/hash-table.md) | 59 |
 | [Dynamic Programming](leetcode-topics/dynamic-programming.md) | 57 |
 | [Sorting](leetcode-topics/sorting.md) | 46 |
-| [Two Pointers](leetcode-topics/two-pointers.md) | 40 |
-| [Depth-First Search](leetcode-topics/depth-first-search.md) | 36 |
+| [Two Pointers](leetcode-topics/two-pointers.md) | 41 |
+| [Depth-First Search](leetcode-topics/depth-first-search.md) | 35 |
 | [Binary Search](leetcode-topics/binary-search.md) | 34 |
 | [Greedy](leetcode-topics/greedy.md) | 34 |
-| [Breadth-First Search](leetcode-topics/breadth-first-search.md) | 32 |
-| [Stack](leetcode-topics/stack.md) | 27 |
+| [Breadth-First Search](leetcode-topics/breadth-first-search.md) | 31 |
+| [Stack](leetcode-topics/stack.md) | 29 |
 | [Matrix](leetcode-topics/matrix.md) | 24 |
 | [Heap (Priority Queue)](leetcode-topics/heap-priority-queue.md) | 20 |
+| [Simulation](leetcode-topics/simulation.md) | 19 |
 | [Tree](leetcode-topics/tree.md) | 18 |
 | [Bit Manipulation](leetcode-topics/bit-manipulation.md) | 17 |
-| [Simulation](leetcode-topics/simulation.md) | 17 |
 | [Binary Tree](leetcode-topics/binary-tree.md) | 16 |
-| [Graph Theory](leetcode-topics/graph-theory.md) | 16 |
 | [Union-Find](leetcode-topics/union-find.md) | 16 |
+| [Graph Theory](leetcode-topics/graph-theory.md) | 15 |
 | [Prefix Sum](leetcode-topics/prefix-sum.md) | 15 |
 | [Linked List](leetcode-topics/linked-list.md) | 14 |
 | [Sliding Window](leetcode-topics/sliding-window.md) | 14 |

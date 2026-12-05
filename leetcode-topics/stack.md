@@ -1,6 +1,6 @@
 # Stack
 
-**Problems solved:** 27
+**Problems solved:** 29
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -30,4 +30,6 @@
 | 1756 | [Minimum Deletions to Make String Balanced](../leetcode-solutions/1756-minimum-deletions-to-make-string-balanced) | Medium |
 | 2021 | [Remove All Occurrences of a Substring](../leetcode-solutions/2021-remove-all-occurrences-of-a-substring) | Medium |
 | 2236 | [Maximum Twin Sum of a Linked List](../leetcode-solutions/2236-maximum-twin-sum-of-a-linked-list) | Medium |
+| 3561 | [Resulting String After Adjacent Removals](../leetcode-solutions/3561-remove-methods-from-project) | Medium |
+| 3561 | [Resulting String After Adjacent Removals](../leetcode-solutions/3561-resulting-string-after-adjacent-removals) | Medium |
 | 4382 | [Count Robot Groups](../leetcode-solutions/4382-count-robot-groups) | Medium |

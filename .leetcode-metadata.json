@@ -3871,21 +3871,21 @@
   },
   "3561": {
     "difficulty": "Medium",
-    "id": 3310,
-    "slug": "remove-methods-from-project",
-    "title": "Remove Methods From Project",
+    "id": 3561,
+    "slug": "resulting-string-after-adjacent-removals",
+    "title": "Resulting String After Adjacent Removals",
     "topics": [
       {
-        "name": "Depth-First Search",
-        "slug": "depth-first-search"
+        "name": "String",
+        "slug": "string"
       },
       {
-        "name": "Breadth-First Search",
-        "slug": "breadth-first-search"
+        "name": "Stack",
+        "slug": "stack"
       },
       {
-        "name": "Graph Theory",
-        "slug": "graph"
+        "name": "Simulation",
+        "slug": "simulation"
       }
     ]
   },
@@ -4558,6 +4558,22 @@
       {
         "name": "Bitmask",
         "slug": "bitmask"
+      }
+    ]
+  },
+  "3884": {
+    "difficulty": "Easy",
+    "id": 3884,
+    "slug": "first-matching-character-from-both-ends",
+    "title": "First Matching Character From Both Ends",
+    "topics": [
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "String",
+        "slug": "string"
       }
     ]
   },

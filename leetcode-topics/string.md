@@ -1,6 +1,6 @@
 # String
 
-**Problems solved:** 79
+**Problems solved:** 82
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -71,12 +71,15 @@
 | 3276 | [Minimum Number of Pushes to Type Word II](../leetcode-solutions/3276-minimum-number-of-pushes-to-type-word-ii) | Medium |
 | 3329 | [Find the Length of the Longest Common Prefix](../leetcode-solutions/3329-find-the-length-of-the-longest-common-prefix) | Medium |
 | 3376 | [Longest Common Suffix Queries](../leetcode-solutions/3376-longest-common-suffix-queries) | Hard |
+| 3561 | [Resulting String After Adjacent Removals](../leetcode-solutions/3561-remove-methods-from-project) | Medium |
+| 3561 | [Resulting String After Adjacent Removals](../leetcode-solutions/3561-resulting-string-after-adjacent-removals) | Medium |
 | 3617 | [Find the Original Typed String I](../leetcode-solutions/3617-find-the-original-typed-string-i) | Easy |
 | 3804 | [Maximize Active Section with Trade II](../leetcode-solutions/3804-maximize-active-section-with-trade-ii) | Hard |
 | 3805 | [Maximize Active Section with Trade I](../leetcode-solutions/3805-maximize-active-section-with-trade-i) | Medium |
 | 3811 | [Reverse Degree of a String](../leetcode-solutions/3811-reverse-degree-of-a-string) | Easy |
 | 3812 | [Smallest Palindromic Rearrangement I](../leetcode-solutions/3812-smallest-palindromic-rearrangement-i) | Medium |
 | 3813 | [Smallest Palindromic Rearrangement II](../leetcode-solutions/3813-smallest-palindromic-rearrangement-ii) | Hard |
+| 3884 | [First Matching Character From Both Ends](../leetcode-solutions/3884-first-matching-character-from-both-ends) | Easy |
 | 4020 | [Lexicographically Smallest Permutation Greater Than Target](../leetcode-solutions/4020-lexicographically-smallest-permutation-greater-than-target) | Medium |
 | 4037 | [Lexicographically Smallest Palindromic Permutation Greater Than Target](../leetcode-solutions/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) | Hard |
 | 4136 | [Concatenate Non-Zero Digits and Multiply by Sum II](../leetcode-solutions/4136-concatenate-non-zero-digits-and-multiply-by-sum-ii) | Medium |
