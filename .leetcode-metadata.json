@@ -2223,6 +2223,26 @@
       }
     ]
   },
+  "2086": {
+    "difficulty": "Medium",
+    "id": 2086,
+    "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+    "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+    "topics": [
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      }
+    ]
+  },
   "2089": {
     "difficulty": "Easy",
     "id": 2089,
@@ -2240,6 +2260,38 @@
       {
         "name": "Sorting",
         "slug": "sorting"
+      }
+    ]
+  },
+  "2097": {
+    "difficulty": "Hard",
+    "id": 2097,
+    "slug": "valid-arrangement-of-pairs",
+    "title": "Valid Arrangement of Pairs",
+    "topics": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Graph Theory",
+        "slug": "graph"
+      },
+      {
+        "name": "Eulerian Circuit",
+        "slug": "eulerian-circuit"
+      },
+      {
+        "name": "Eulerian Path",
+        "slug": "eulerian-path"
+      },
+      {
+        "name": "Semi-Eulerian Graph",
+        "slug": "semi-eulerian-graph"
       }
     ]
   },

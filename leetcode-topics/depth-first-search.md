@@ -1,6 +1,6 @@
 # Depth-First Search
 
-**Problems solved:** 35
+**Problems solved:** 36
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -35,6 +35,7 @@
 | 1428 | [Jump Game III](../leetcode-solutions/1428-jump-game-iii) | Medium |
 | 1507 | [Check if There is a Valid Path in a Grid](../leetcode-solutions/1507-check-if-there-is-a-valid-path-in-a-grid) | Medium |
 | 1663 | [Detect Cycles in 2D Grid](../leetcode-solutions/1663-detect-cycles-in-2d-grid) | Medium |
+| 2097 | [Valid Arrangement of Pairs](../leetcode-solutions/2097-valid-arrangement-of-pairs) | Hard |
 | 2582 | [Minimum Score of a Path Between Two Cities](../leetcode-solutions/2582-minimum-score-of-a-path-between-two-cities) | Medium |
 | 2793 | [Count the Number of Complete Components](../leetcode-solutions/2793-count-the-number-of-complete-components) | Medium |
 | 3842 | [Number of Ways to Assign Edge Weights II](../leetcode-solutions/3842-number-of-ways-to-assign-edge-weights-ii) | Hard |

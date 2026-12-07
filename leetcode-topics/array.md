@@ -1,6 +1,6 @@
 # Array
 
-**Problems solved:** 193
+**Problems solved:** 194
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -132,6 +132,7 @@
 | 2043 | [Cyclically Rotating a Grid](../leetcode-solutions/2043-cyclically-rotating-a-grid) | Medium |
 | 2058 | [Concatenation of Array](../leetcode-solutions/2058-concatenation-of-array) | Easy |
 | 2089 | [Find Target Indices After Sorting Array](../leetcode-solutions/2089-find-target-indices-after-sorting-array) | Easy |
+| 2097 | [Valid Arrangement of Pairs](../leetcode-solutions/2097-valid-arrangement-of-pairs) | Hard |
 | 2099 | [Number of Strings That Appear as Substrings in Word](../leetcode-solutions/2099-number-of-strings-that-appear-as-substrings-in-word) | Easy |
 | 2106 | [Find Greatest Common Divisor of Array](../leetcode-solutions/2106-find-greatest-common-divisor-of-array) | Easy |
 | 2156 | [Stone Game IX](../leetcode-solutions/2156-stone-game-ix) | Medium |

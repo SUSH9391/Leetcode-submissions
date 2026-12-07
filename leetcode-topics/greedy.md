@@ -1,6 +1,6 @@
 # Greedy
 
-**Problems solved:** 34
+**Problems solved:** 35
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -24,6 +24,7 @@
 | 1784 | [Minimum Initial Energy to Finish Tasks](../leetcode-solutions/1784-minimum-initial-energy-to-finish-tasks) | Hard |
 | 1956 | [Maximum Element After Decreasing and Rearranging](../leetcode-solutions/1956-maximum-element-after-decreasing-and-rearranging) | Medium |
 | 2026 | [Merge Triplets to Form Target Triplet](../leetcode-solutions/2026-merge-triplets-to-form-target-triplet) | Medium |
+| 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](../leetcode-solutions/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) | Medium |
 | 2156 | [Stone Game IX](../leetcode-solutions/2156-stone-game-ix) | Medium |
 | 2212 | [Removing Minimum and Maximum From Array](../leetcode-solutions/2212-removing-minimum-and-maximum-from-array) | Medium |
 | 2245 | [Destroying Asteroids](../leetcode-solutions/2245-destroying-asteroids) | Medium |

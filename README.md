@@ -4,28 +4,28 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 
 ## Progress
 
-**Total indexed:** 340
+**Total indexed:** 342
 
 | Difficulty | Solved |
 |---|---:|
 | Easy | 106 |
-| Medium | 183 |
-| Hard | 51 |
+| Medium | 184 |
+| Hard | 52 |
 
 ## Topics
 
 | Topic | Problems |
 |---|---:|
-| [Array](leetcode-topics/array.md) | 193 |
-| [String](leetcode-topics/string.md) | 82 |
+| [Array](leetcode-topics/array.md) | 194 |
+| [String](leetcode-topics/string.md) | 83 |
 | [Math](leetcode-topics/math.md) | 62 |
 | [Hash Table](leetcode-topics/hash-table.md) | 59 |
-| [Dynamic Programming](leetcode-topics/dynamic-programming.md) | 57 |
+| [Dynamic Programming](leetcode-topics/dynamic-programming.md) | 58 |
 | [Sorting](leetcode-topics/sorting.md) | 46 |
 | [Two Pointers](leetcode-topics/two-pointers.md) | 41 |
-| [Depth-First Search](leetcode-topics/depth-first-search.md) | 35 |
+| [Depth-First Search](leetcode-topics/depth-first-search.md) | 36 |
+| [Greedy](leetcode-topics/greedy.md) | 35 |
 | [Binary Search](leetcode-topics/binary-search.md) | 34 |
-| [Greedy](leetcode-topics/greedy.md) | 34 |
 | [Breadth-First Search](leetcode-topics/breadth-first-search.md) | 31 |
 | [Stack](leetcode-topics/stack.md) | 29 |
 | [Matrix](leetcode-topics/matrix.md) | 24 |
@@ -34,8 +34,8 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 | [Tree](leetcode-topics/tree.md) | 18 |
 | [Bit Manipulation](leetcode-topics/bit-manipulation.md) | 17 |
 | [Binary Tree](leetcode-topics/binary-tree.md) | 16 |
+| [Graph Theory](leetcode-topics/graph-theory.md) | 16 |
 | [Union-Find](leetcode-topics/union-find.md) | 16 |
-| [Graph Theory](leetcode-topics/graph-theory.md) | 15 |
 | [Prefix Sum](leetcode-topics/prefix-sum.md) | 15 |
 | [Linked List](leetcode-topics/linked-list.md) | 14 |
 | [Sliding Window](leetcode-topics/sliding-window.md) | 14 |
@@ -69,11 +69,14 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 | [Counting Sort](leetcode-topics/counting-sort.md) | 2 |
 | [Data Stream](leetcode-topics/data-stream.md) | 2 |
 | [Directed Acyclic Graph](leetcode-topics/directed-acyclic-graph.md) | 2 |
+| [Eulerian Circuit](leetcode-topics/eulerian-circuit.md) | 2 |
+| [Eulerian Path](leetcode-topics/eulerian-path.md) | 2 |
 | [Floyd's Cycle Finding Algorithm](leetcode-topics/floyd-s-cycle-finding-algorithm.md) | 2 |
 | [Longest Increasing Subsequence](leetcode-topics/longest-increasing-subsequence.md) | 2 |
 | [Memoization](leetcode-topics/memoization.md) | 2 |
 | [Merge Sort](leetcode-topics/merge-sort.md) | 2 |
 | [Ordered Set](leetcode-topics/ordered-set.md) | 2 |
+| [Semi-Eulerian Graph](leetcode-topics/semi-eulerian-graph.md) | 2 |
 | [Shell](leetcode-topics/shell.md) | 2 |
 | [String Matching](leetcode-topics/string-matching.md) | 2 |
 | [Algorithm X](leetcode-topics/algorithm-x.md) | 1 |
@@ -87,8 +90,6 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 | [Bucket Sort](leetcode-topics/bucket-sort.md) | 1 |
 | [Complete Knapsack](leetcode-topics/complete-knapsack.md) | 1 |
 | [Doubly-Linked List](leetcode-topics/doubly-linked-list.md) | 1 |
-| [Eulerian Circuit](leetcode-topics/eulerian-circuit.md) | 1 |
-| [Eulerian Path](leetcode-topics/eulerian-path.md) | 1 |
 | [Inclusion-Exclusion Principle](leetcode-topics/inclusion-exclusion-principle.md) | 1 |
 | [K-D Tree](leetcode-topics/k-d-tree.md) | 1 |
 | [Knuth–Morris–Pratt Algorithm](leetcode-topics/knuth-morris-pratt-algorithm.md) | 1 |
@@ -106,7 +107,6 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 | [Prime Number Sieve](leetcode-topics/prime-number-sieve.md) | 1 |
 | [Quicksort](leetcode-topics/quicksort.md) | 1 |
 | [Range Minimum/Maximum Query](leetcode-topics/range-minimum-maximum-query.md) | 1 |
-| [Semi-Eulerian Graph](leetcode-topics/semi-eulerian-graph.md) | 1 |
 | [Sieve Theory](leetcode-topics/sieve-theory.md) | 1 |
 | [Ternary Search](leetcode-topics/ternary-search.md) | 1 |
 | [Z Algorithm](leetcode-topics/z-algorithm.md) | 1 |
