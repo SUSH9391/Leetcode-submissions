@@ -1,6 +1,6 @@
 # Array
 
-**Problems solved:** 194
+**Problems solved:** 195
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -139,6 +139,7 @@
 | 2160 | [Minimum Operations to Make a Uni-Value Grid](../leetcode-solutions/2160-minimum-operations-to-make-a-uni-value-grid) | Medium |
 | 2212 | [Removing Minimum and Maximum From Array](../leetcode-solutions/2212-removing-minimum-and-maximum-from-array) | Medium |
 | 2245 | [Destroying Asteroids](../leetcode-solutions/2245-destroying-asteroids) | Medium |
+| 2256 | [Minimum Average Difference](../leetcode-solutions/2256-minimum-average-difference) | Medium |
 | 2316 | [Count Hills and Valleys in an Array](../leetcode-solutions/2316-count-hills-and-valleys-in-an-array) | Easy |
 | 2319 | [Longest Substring of One Repeating Character](../leetcode-solutions/2319-longest-substring-of-one-repeating-character) | Hard |
 | 2567 | [Minimum Score by Changing Two Elements](../leetcode-solutions/2567-minimum-score-by-changing-two-elements) | Medium |

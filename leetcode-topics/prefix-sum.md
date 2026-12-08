@@ -1,6 +1,6 @@
 # Prefix Sum
 
-**Problems solved:** 15
+**Problems solved:** 16
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -11,6 +11,7 @@
 | 1833 | [Find the Highest Altitude](../leetcode-solutions/1833-find-the-highest-altitude) | Easy |
 | 2001 | [Jump Game VII](../leetcode-solutions/2001-jump-game-vii) | Medium |
 | 2002 | [Stone Game VIII](../leetcode-solutions/2002-stone-game-viii) | Hard |
+| 2256 | [Minimum Average Difference](../leetcode-solutions/2256-minimum-average-difference) | Medium |
 | 3470 | [Maximum Score From Grid Operations](../leetcode-solutions/3470-maximum-score-from-grid-operations) | Hard |
 | 3583 | [Sorted GCD Pair Queries](../leetcode-solutions/3583-sorted-gcd-pair-queries) | Hard |
 | 4074 | [Count Subarrays With Majority Element I](../leetcode-solutions/4074-count-subarrays-with-majority-element-i) | Medium |

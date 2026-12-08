@@ -2635,6 +2635,22 @@
       }
     ]
   },
+  "2256": {
+    "difficulty": "Medium",
+    "id": 2256,
+    "slug": "minimum-average-difference",
+    "title": "Minimum Average Difference",
+    "topics": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Prefix Sum",
+        "slug": "prefix-sum"
+      }
+    ]
+  },
   "226": {
     "difficulty": "Easy",
     "id": 226,

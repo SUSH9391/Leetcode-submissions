@@ -4,19 +4,19 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 
 ## Progress
 
-**Total indexed:** 342
+**Total indexed:** 343
 
 | Difficulty | Solved |
 |---|---:|
 | Easy | 106 |
-| Medium | 184 |
+| Medium | 185 |
 | Hard | 52 |
 
 ## Topics
 
 | Topic | Problems |
 |---|---:|
-| [Array](leetcode-topics/array.md) | 194 |
+| [Array](leetcode-topics/array.md) | 195 |
 | [String](leetcode-topics/string.md) | 83 |
 | [Math](leetcode-topics/math.md) | 62 |
 | [Hash Table](leetcode-topics/hash-table.md) | 59 |
@@ -35,8 +35,8 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 | [Bit Manipulation](leetcode-topics/bit-manipulation.md) | 17 |
 | [Binary Tree](leetcode-topics/binary-tree.md) | 16 |
 | [Graph Theory](leetcode-topics/graph-theory.md) | 16 |
+| [Prefix Sum](leetcode-topics/prefix-sum.md) | 16 |
 | [Union-Find](leetcode-topics/union-find.md) | 16 |
-| [Prefix Sum](leetcode-topics/prefix-sum.md) | 15 |
 | [Linked List](leetcode-topics/linked-list.md) | 14 |
 | [Sliding Window](leetcode-topics/sliding-window.md) | 14 |
 | [Backtracking](leetcode-topics/backtracking.md) | 12 |

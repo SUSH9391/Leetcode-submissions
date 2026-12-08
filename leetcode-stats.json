@@ -1,12 +1,12 @@
 {
-  "total_indexed": 342,
+  "total_indexed": 343,
   "difficulty": {
     "Easy": 106,
-    "Medium": 184,
+    "Medium": 185,
     "Hard": 52
   },
   "topics": {
-    "Array": 194,
+    "Array": 195,
     "Hash Table": 59,
     "Linked List": 14,
     "Math": 62,
@@ -65,7 +65,7 @@
     "Binary Search Tree": 3,
     "Binary Lifting": 1,
     "Lowest Common Ancestor": 1,
-    "Prefix Sum": 15,
+    "Prefix Sum": 16,
     "Pigeonhole Principle": 1,
     "Data Stream": 2,
     "Longest Increasing Subsequence": 2,
