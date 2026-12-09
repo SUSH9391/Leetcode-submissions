@@ -1,17 +1,17 @@
 {
-  "total_indexed": 343,
+  "total_indexed": 344,
   "difficulty": {
     "Easy": 106,
     "Medium": 185,
-    "Hard": 52
+    "Hard": 53
   },
   "topics": {
-    "Array": 195,
-    "Hash Table": 59,
+    "Array": 196,
+    "Hash Table": 60,
     "Linked List": 14,
     "Math": 62,
     "Recursion": 7,
-    "String": 83,
+    "String": 84,
     "Sliding Window": 14,
     "Binary Search": 34,
     "Divide and Conquer": 11,
@@ -24,7 +24,7 @@
     "Backtracking": 12,
     "Stack": 29,
     "Bracket Sequences": 10,
-    "String Matching": 2,
+    "String Matching": 3,
     "Z Algorithm": 1,
     "Knuth\u2013Morris\u2013Pratt Algorithm": 1,
     "Boyer\u2013Moore String-Search Algorithm": 1,

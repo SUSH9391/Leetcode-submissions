@@ -4,22 +4,22 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 
 ## Progress
 
-**Total indexed:** 343
+**Total indexed:** 344
 
 | Difficulty | Solved |
 |---|---:|
 | Easy | 106 |
 | Medium | 185 |
-| Hard | 52 |
+| Hard | 53 |
 
 ## Topics
 
 | Topic | Problems |
 |---|---:|
-| [Array](leetcode-topics/array.md) | 195 |
-| [String](leetcode-topics/string.md) | 83 |
+| [Array](leetcode-topics/array.md) | 196 |
+| [String](leetcode-topics/string.md) | 84 |
 | [Math](leetcode-topics/math.md) | 62 |
-| [Hash Table](leetcode-topics/hash-table.md) | 59 |
+| [Hash Table](leetcode-topics/hash-table.md) | 60 |
 | [Dynamic Programming](leetcode-topics/dynamic-programming.md) | 58 |
 | [Sorting](leetcode-topics/sorting.md) | 46 |
 | [Two Pointers](leetcode-topics/two-pointers.md) | 41 |
@@ -63,6 +63,7 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 | [DP on Trees](leetcode-topics/dp-on-trees.md) | 3 |
 | [Knapsack Problem](leetcode-topics/knapsack-problem.md) | 3 |
 | [Quickselect](leetcode-topics/quickselect.md) | 3 |
+| [String Matching](leetcode-topics/string-matching.md) | 3 |
 | [Zero-Sum Game](leetcode-topics/zero-sum-game.md) | 3 |
 | [0-1 Knapsack](leetcode-topics/0-1-knapsack.md) | 2 |
 | [Boyer–Moore Majority Vote Algorithm](leetcode-topics/boyer-moore-majority-vote-algorithm.md) | 2 |
@@ -78,7 +79,6 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 | [Ordered Set](leetcode-topics/ordered-set.md) | 2 |
 | [Semi-Eulerian Graph](leetcode-topics/semi-eulerian-graph.md) | 2 |
 | [Shell](leetcode-topics/shell.md) | 2 |
-| [String Matching](leetcode-topics/string-matching.md) | 2 |
 | [Algorithm X](leetcode-topics/algorithm-x.md) | 1 |
 | [Bidirectional Search](leetcode-topics/bidirectional-search.md) | 1 |
 | [Binary Indexed Tree](leetcode-topics/binary-indexed-tree.md) | 1 |

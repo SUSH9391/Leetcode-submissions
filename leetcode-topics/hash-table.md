@@ -1,6 +1,6 @@
 # Hash Table
 
-**Problems solved:** 59
+**Problems solved:** 60
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -42,6 +42,7 @@
 | 1793 | [Minimum Moves to Make Array Complementary](../leetcode-solutions/1793-minimum-moves-to-make-array-complementary) | Medium |
 | 1798 | [Max Number of K-Sum Pairs](../leetcode-solutions/1798-max-number-of-k-sum-pairs) | Medium |
 | 1934 | [Evaluate the Bracket Pairs of a String](../leetcode-solutions/1934-evaluate-the-bracket-pairs-of-a-string) | Medium |
+| 2301 | [Match Substring After Replacement](../leetcode-solutions/2301-match-substring-after-replacement) | Hard |
 | 2634 | [Minimum Common Value](../leetcode-solutions/2634-minimum-common-value) | Easy |
 | 2747 | [Count Zero Request Servers](../leetcode-solutions/2747-count-zero-request-servers) | Medium |
 | 2766 | [Find the Prefix Common Array of Two Arrays](../leetcode-solutions/2766-find-the-prefix-common-array-of-two-arrays) | Medium |

@@ -1,6 +1,6 @@
 # String
 
-**Problems solved:** 83
+**Problems solved:** 84
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -65,6 +65,7 @@
 | 2021 | [Remove All Occurrences of a Substring](../leetcode-solutions/2021-remove-all-occurrences-of-a-substring) | Medium |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](../leetcode-solutions/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) | Medium |
 | 2099 | [Number of Strings That Appear as Substrings in Word](../leetcode-solutions/2099-number-of-strings-that-appear-as-substrings-in-word) | Easy |
+| 2301 | [Match Substring After Replacement](../leetcode-solutions/2301-match-substring-after-replacement) | Hard |
 | 2319 | [Longest Substring of One Repeating Character](../leetcode-solutions/2319-longest-substring-of-one-repeating-character) | Hard |
 | 2559 | [Maximum Number of Non-overlapping Palindrome Substrings](../leetcode-solutions/2559-maximum-number-of-non-overlapping-palindrome-substrings) | Hard |
 | 3150 | [Shortest and Lexicographically Smallest Beautiful String](../leetcode-solutions/3150-shortest-and-lexicographically-smallest-beautiful-string) | Medium |

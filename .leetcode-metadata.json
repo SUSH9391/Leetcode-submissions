@@ -2727,6 +2727,30 @@
       }
     ]
   },
+  "2301": {
+    "difficulty": "Hard",
+    "id": 2301,
+    "slug": "match-substring-after-replacement",
+    "title": "Match Substring After Replacement",
+    "topics": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Hash Table",
+        "slug": "hash-table"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      },
+      {
+        "name": "String Matching",
+        "slug": "string-matching"
+      }
+    ]
+  },
   "2316": {
     "difficulty": "Easy",
     "id": 2210,
