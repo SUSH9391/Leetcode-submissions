@@ -4,22 +4,22 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 
 ## Progress
 
-**Total indexed:** 344
+**Total indexed:** 345
 
 | Difficulty | Solved |
 |---|---:|
 | Easy | 106 |
-| Medium | 185 |
+| Medium | 186 |
 | Hard | 53 |
 
 ## Topics
 
 | Topic | Problems |
 |---|---:|
-| [Array](leetcode-topics/array.md) | 196 |
+| [Array](leetcode-topics/array.md) | 197 |
 | [String](leetcode-topics/string.md) | 84 |
 | [Math](leetcode-topics/math.md) | 62 |
-| [Hash Table](leetcode-topics/hash-table.md) | 60 |
+| [Hash Table](leetcode-topics/hash-table.md) | 61 |
 | [Dynamic Programming](leetcode-topics/dynamic-programming.md) | 58 |
 | [Sorting](leetcode-topics/sorting.md) | 46 |
 | [Two Pointers](leetcode-topics/two-pointers.md) | 41 |
@@ -30,7 +30,7 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 | [Stack](leetcode-topics/stack.md) | 29 |
 | [Matrix](leetcode-topics/matrix.md) | 24 |
 | [Heap (Priority Queue)](leetcode-topics/heap-priority-queue.md) | 20 |
-| [Simulation](leetcode-topics/simulation.md) | 19 |
+| [Simulation](leetcode-topics/simulation.md) | 20 |
 | [Tree](leetcode-topics/tree.md) | 18 |
 | [Bit Manipulation](leetcode-topics/bit-manipulation.md) | 17 |
 | [Binary Tree](leetcode-topics/binary-tree.md) | 16 |

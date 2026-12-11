@@ -1,6 +1,6 @@
 # Array
 
-**Problems solved:** 196
+**Problems solved:** 197
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -140,6 +140,7 @@
 | 2212 | [Removing Minimum and Maximum From Array](../leetcode-solutions/2212-removing-minimum-and-maximum-from-array) | Medium |
 | 2245 | [Destroying Asteroids](../leetcode-solutions/2245-destroying-asteroids) | Medium |
 | 2256 | [Minimum Average Difference](../leetcode-solutions/2256-minimum-average-difference) | Medium |
+| 2295 | [Replace Elements in an Array](../leetcode-solutions/2295-replace-elements-in-an-array) | Medium |
 | 2301 | [Match Substring After Replacement](../leetcode-solutions/2301-match-substring-after-replacement) | Hard |
 | 2316 | [Count Hills and Valleys in an Array](../leetcode-solutions/2316-count-hills-and-valleys-in-an-array) | Easy |
 | 2319 | [Longest Substring of One Repeating Character](../leetcode-solutions/2319-longest-substring-of-one-repeating-character) | Hard |

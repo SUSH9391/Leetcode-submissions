@@ -1,13 +1,13 @@
 {
-  "total_indexed": 344,
+  "total_indexed": 345,
   "difficulty": {
     "Easy": 106,
-    "Medium": 185,
+    "Medium": 186,
     "Hard": 53
   },
   "topics": {
-    "Array": 196,
-    "Hash Table": 60,
+    "Array": 197,
+    "Hash Table": 61,
     "Linked List": 14,
     "Math": 62,
     "Recursion": 7,
@@ -30,7 +30,7 @@
     "Boyer\u2013Moore String-Search Algorithm": 1,
     "Matrix": 24,
     "Monotonic Stack": 7,
-    "Simulation": 19,
+    "Simulation": 20,
     "Algorithm X": 1,
     "Quicksort": 1,
     "Combinatorics": 6,
