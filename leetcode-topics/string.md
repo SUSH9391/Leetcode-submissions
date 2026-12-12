@@ -1,6 +1,6 @@
 # String
 
-**Problems solved:** 84
+**Problems solved:** 85
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -82,6 +82,7 @@
 | 3812 | [Smallest Palindromic Rearrangement I](../leetcode-solutions/3812-smallest-palindromic-rearrangement-i) | Medium |
 | 3813 | [Smallest Palindromic Rearrangement II](../leetcode-solutions/3813-smallest-palindromic-rearrangement-ii) | Hard |
 | 3884 | [First Matching Character From Both Ends](../leetcode-solutions/3884-first-matching-character-from-both-ends) | Easy |
+| 3983 | [Subsequence After One Replacement](../leetcode-solutions/3983-subsequence-after-one-replacement) | Medium |
 | 4020 | [Lexicographically Smallest Permutation Greater Than Target](../leetcode-solutions/4020-lexicographically-smallest-permutation-greater-than-target) | Medium |
 | 4037 | [Lexicographically Smallest Palindromic Permutation Greater Than Target](../leetcode-solutions/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) | Hard |
 | 4136 | [Concatenate Non-Zero Digits and Multiply by Sum II](../leetcode-solutions/4136-concatenate-non-zero-digits-and-multiply-by-sum-ii) | Medium |

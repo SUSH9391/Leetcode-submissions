@@ -4877,6 +4877,22 @@
       }
     ]
   },
+  "3983": {
+    "difficulty": "Medium",
+    "id": 3983,
+    "slug": "subsequence-after-one-replacement",
+    "title": "Subsequence After One Replacement",
+    "topics": [
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      }
+    ]
+  },
   "3986": {
     "difficulty": "Medium",
     "id": 3742,

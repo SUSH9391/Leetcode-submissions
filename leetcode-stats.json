@@ -1,8 +1,8 @@
 {
-  "total_indexed": 345,
+  "total_indexed": 346,
   "difficulty": {
     "Easy": 106,
-    "Medium": 186,
+    "Medium": 187,
     "Hard": 53
   },
   "topics": {
@@ -11,11 +11,11 @@
     "Linked List": 14,
     "Math": 62,
     "Recursion": 7,
-    "String": 84,
+    "String": 85,
     "Sliding Window": 14,
     "Binary Search": 34,
     "Divide and Conquer": 11,
-    "Two Pointers": 41,
+    "Two Pointers": 42,
     "Dynamic Programming": 58,
     "Manacher": 1,
     "Greedy": 35,

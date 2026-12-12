@@ -4,12 +4,12 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 
 ## Progress
 
-**Total indexed:** 345
+**Total indexed:** 346
 
 | Difficulty | Solved |
 |---|---:|
 | Easy | 106 |
-| Medium | 186 |
+| Medium | 187 |
 | Hard | 53 |
 
 ## Topics
@@ -17,12 +17,12 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 | Topic | Problems |
 |---|---:|
 | [Array](leetcode-topics/array.md) | 197 |
-| [String](leetcode-topics/string.md) | 84 |
+| [String](leetcode-topics/string.md) | 85 |
 | [Math](leetcode-topics/math.md) | 62 |
 | [Hash Table](leetcode-topics/hash-table.md) | 61 |
 | [Dynamic Programming](leetcode-topics/dynamic-programming.md) | 58 |
 | [Sorting](leetcode-topics/sorting.md) | 46 |
-| [Two Pointers](leetcode-topics/two-pointers.md) | 41 |
+| [Two Pointers](leetcode-topics/two-pointers.md) | 42 |
 | [Depth-First Search](leetcode-topics/depth-first-search.md) | 36 |
 | [Greedy](leetcode-topics/greedy.md) | 35 |
 | [Binary Search](leetcode-topics/binary-search.md) | 34 |

@@ -1,6 +1,6 @@
 # Two Pointers
 
-**Problems solved:** 41
+**Problems solved:** 42
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -43,5 +43,6 @@
 | 3852 | [Path Existence Queries in a Graph II](../leetcode-solutions/3852-path-existence-queries-in-a-graph-ii) | Hard |
 | 3884 | [First Matching Character From Both Ends](../leetcode-solutions/3884-first-matching-character-from-both-ends) | Easy |
 | 3965 | [Earliest Finish Time for Land and Water Rides I](../leetcode-solutions/3965-earliest-finish-time-for-land-and-water-rides-i) | Easy |
+| 3983 | [Subsequence After One Replacement](../leetcode-solutions/3983-subsequence-after-one-replacement) | Medium |
 | 4037 | [Lexicographically Smallest Palindromic Permutation Greater Than Target](../leetcode-solutions/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) | Hard |
 | 4242 | [Sum of GCD of Formed Pairs](../leetcode-solutions/4242-sum-of-gcd-of-formed-pairs) | Medium |
