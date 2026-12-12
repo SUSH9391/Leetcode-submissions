@@ -1,6 +1,6 @@
 # Array
 
-**Problems solved:** 197
+**Problems solved:** 198
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -166,6 +166,7 @@
 | 3608 | [Find the Number of Subsequences With Equal GCD](../leetcode-solutions/3608-find-the-number-of-subsequences-with-equal-gcd) | Hard |
 | 3644 | [Maximum K to Sort a Permutation](../leetcode-solutions/3644-maximum-k-to-sort-a-permutation) | Medium |
 | 3705 | [Find the Largest Almost Missing Integer](../leetcode-solutions/3705-find-the-largest-almost-missing-integer) | Easy |
+| 3732 | [Maximum Product of Three Elements After One Replacement](../leetcode-solutions/3732-maximum-product-of-three-elements-after-one-replacement) | Medium |
 | 3736 | [Minimum Moves to Equal Array Elements III](../leetcode-solutions/3736-minimum-moves-to-equal-array-elements-iii) | Easy |
 | 3762 | [Maximize the Minimum Game Score](../leetcode-solutions/3762-maximize-the-minimum-game-score) | Hard |
 | 3763 | [Separate Squares I](../leetcode-solutions/3763-separate-squares-i) | Medium |

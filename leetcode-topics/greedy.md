@@ -1,6 +1,6 @@
 # Greedy
 
-**Problems solved:** 35
+**Problems solved:** 36
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -32,6 +32,7 @@
 | 2567 | [Minimum Score by Changing Two Elements](../leetcode-solutions/2567-minimum-score-by-changing-two-elements) | Medium |
 | 3275 | [Minimum Number of Pushes to Type Word I](../leetcode-solutions/3275-minimum-number-of-pushes-to-type-word-i) | Easy |
 | 3276 | [Minimum Number of Pushes to Type Word II](../leetcode-solutions/3276-minimum-number-of-pushes-to-type-word-ii) | Medium |
+| 3732 | [Maximum Product of Three Elements After One Replacement](../leetcode-solutions/3732-maximum-product-of-three-elements-after-one-replacement) | Medium |
 | 3762 | [Maximize the Minimum Game Score](../leetcode-solutions/3762-maximize-the-minimum-game-score) | Hard |
 | 3789 | [Minimum Cost to Acquire Required Items](../leetcode-solutions/3789-minimum-cost-to-acquire-required-items) | Medium |
 | 3852 | [Path Existence Queries in a Graph II](../leetcode-solutions/3852-path-existence-queries-in-a-graph-ii) | Hard |

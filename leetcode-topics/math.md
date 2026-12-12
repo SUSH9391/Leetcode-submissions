@@ -1,6 +1,6 @@
 # Math
 
-**Problems solved:** 62
+**Problems solved:** 63
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -44,6 +44,7 @@
 | 3606 | [Minimum Element After Replacement With Digit Sum](../leetcode-solutions/3606-minimum-element-after-replacement-with-digit-sum) | Easy |
 | 3608 | [Find the Number of Subsequences With Equal GCD](../leetcode-solutions/3608-find-the-number-of-subsequences-with-equal-gcd) | Hard |
 | 3626 | [Smallest Divisible Digit Product I](../leetcode-solutions/3626-smallest-divisible-digit-product-i) | Easy |
+| 3732 | [Maximum Product of Three Elements After One Replacement](../leetcode-solutions/3732-maximum-product-of-three-elements-after-one-replacement) | Medium |
 | 3736 | [Minimum Moves to Equal Array Elements III](../leetcode-solutions/3736-minimum-moves-to-equal-array-elements-iii) | Easy |
 | 3781 | [Maximize the Distance Between Points on a Square](../leetcode-solutions/3781-maximize-the-distance-between-points-on-a-square) | Hard |
 | 3789 | [Minimum Cost to Acquire Required Items](../leetcode-solutions/3789-minimum-cost-to-acquire-required-items) | Medium |

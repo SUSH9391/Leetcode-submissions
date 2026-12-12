@@ -4,27 +4,27 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 
 ## Progress
 
-**Total indexed:** 346
+**Total indexed:** 347
 
 | Difficulty | Solved |
 |---|---:|
 | Easy | 106 |
-| Medium | 187 |
+| Medium | 188 |
 | Hard | 53 |
 
 ## Topics
 
 | Topic | Problems |
 |---|---:|
-| [Array](leetcode-topics/array.md) | 197 |
+| [Array](leetcode-topics/array.md) | 198 |
 | [String](leetcode-topics/string.md) | 85 |
-| [Math](leetcode-topics/math.md) | 62 |
+| [Math](leetcode-topics/math.md) | 63 |
 | [Hash Table](leetcode-topics/hash-table.md) | 61 |
 | [Dynamic Programming](leetcode-topics/dynamic-programming.md) | 58 |
-| [Sorting](leetcode-topics/sorting.md) | 46 |
+| [Sorting](leetcode-topics/sorting.md) | 47 |
 | [Two Pointers](leetcode-topics/two-pointers.md) | 42 |
 | [Depth-First Search](leetcode-topics/depth-first-search.md) | 36 |
-| [Greedy](leetcode-topics/greedy.md) | 35 |
+| [Greedy](leetcode-topics/greedy.md) | 36 |
 | [Binary Search](leetcode-topics/binary-search.md) | 34 |
 | [Breadth-First Search](leetcode-topics/breadth-first-search.md) | 31 |
 | [Stack](leetcode-topics/stack.md) | 29 |

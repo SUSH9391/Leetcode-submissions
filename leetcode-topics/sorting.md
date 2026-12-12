@@ -1,6 +1,6 @@
 # Sorting
 
-**Problems solved:** 46
+**Problems solved:** 47
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -43,6 +43,7 @@
 | 3219 | [Make Lexicographically Smallest Array by Swapping Elements](../leetcode-solutions/3219-make-lexicographically-smallest-array-by-swapping-elements) | Medium |
 | 3276 | [Minimum Number of Pushes to Type Word II](../leetcode-solutions/3276-minimum-number-of-pushes-to-type-word-ii) | Medium |
 | 3562 | [Maximum Score of Non-overlapping Intervals](../leetcode-solutions/3562-maximum-score-of-non-overlapping-intervals) | Hard |
+| 3732 | [Maximum Product of Three Elements After One Replacement](../leetcode-solutions/3732-maximum-product-of-three-elements-after-one-replacement) | Medium |
 | 3781 | [Maximize the Distance Between Points on a Square](../leetcode-solutions/3781-maximize-the-distance-between-points-on-a-square) | Hard |
 | 3812 | [Smallest Palindromic Rearrangement I](../leetcode-solutions/3812-smallest-palindromic-rearrangement-i) | Medium |
 | 3852 | [Path Existence Queries in a Graph II](../leetcode-solutions/3852-path-existence-queries-in-a-graph-ii) | Hard |

@@ -4201,6 +4201,30 @@
       }
     ]
   },
+  "3732": {
+    "difficulty": "Medium",
+    "id": 3732,
+    "slug": "maximum-product-of-three-elements-after-one-replacement",
+    "title": "Maximum Product of Three Elements After One Replacement",
+    "topics": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Greedy",
+        "slug": "greedy"
+      },
+      {
+        "name": "Sorting",
+        "slug": "sorting"
+      }
+    ]
+  },
   "3736": {
     "difficulty": "Easy",
     "id": 3736,

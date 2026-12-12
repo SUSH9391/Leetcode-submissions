@@ -1,15 +1,15 @@
 {
-  "total_indexed": 346,
+  "total_indexed": 347,
   "difficulty": {
     "Easy": 106,
-    "Medium": 187,
+    "Medium": 188,
     "Hard": 53
   },
   "topics": {
-    "Array": 197,
+    "Array": 198,
     "Hash Table": 61,
     "Linked List": 14,
-    "Math": 62,
+    "Math": 63,
     "Recursion": 7,
     "String": 85,
     "Sliding Window": 14,
@@ -18,9 +18,9 @@
     "Two Pointers": 42,
     "Dynamic Programming": 58,
     "Manacher": 1,
-    "Greedy": 35,
+    "Greedy": 36,
     "Trie": 4,
-    "Sorting": 46,
+    "Sorting": 47,
     "Backtracking": 12,
     "Stack": 29,
     "Bracket Sequences": 10,
