@@ -1771,6 +1771,18 @@
       }
     ]
   },
+  "1844": {
+    "difficulty": "Easy",
+    "id": 1844,
+    "slug": "replace-all-digits-with-characters",
+    "title": "Replace All Digits with Characters",
+    "topics": [
+      {
+        "name": "String",
+        "slug": "string"
+      }
+    ]
+  },
   "1882": {
     "difficulty": "Medium",
     "id": 1882,

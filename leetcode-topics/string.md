@@ -1,6 +1,6 @@
 # String
 
-**Problems solved:** 85
+**Problems solved:** 86
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -59,6 +59,7 @@
 | 1644 | [Maximum Number of Non-Overlapping Substrings](../leetcode-solutions/1644-maximum-number-of-non-overlapping-substrings) | Hard |
 | 1737 | [Maximum Nesting Depth of the Parentheses](../leetcode-solutions/1737-maximum-nesting-depth-of-the-parentheses) | Easy |
 | 1756 | [Minimum Deletions to Make String Balanced](../leetcode-solutions/1756-minimum-deletions-to-make-string-balanced) | Medium |
+| 1844 | [Replace All Digits with Characters](../leetcode-solutions/1844-replace-all-digits-with-characters) | Easy |
 | 1894 | [Merge Strings Alternately](../leetcode-solutions/1894-merge-strings-alternately) | Easy |
 | 1934 | [Evaluate the Bracket Pairs of a String](../leetcode-solutions/1934-evaluate-the-bracket-pairs-of-a-string) | Medium |
 | 2001 | [Jump Game VII](../leetcode-solutions/2001-jump-game-vii) | Medium |

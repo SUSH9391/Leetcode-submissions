@@ -1,7 +1,7 @@
 {
-  "total_indexed": 347,
+  "total_indexed": 348,
   "difficulty": {
-    "Easy": 106,
+    "Easy": 107,
     "Medium": 188,
     "Hard": 53
   },
@@ -11,7 +11,7 @@
     "Linked List": 14,
     "Math": 63,
     "Recursion": 7,
-    "String": 85,
+    "String": 86,
     "Sliding Window": 14,
     "Binary Search": 34,
     "Divide and Conquer": 11,

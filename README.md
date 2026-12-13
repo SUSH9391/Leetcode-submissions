@@ -4,11 +4,11 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 
 ## Progress
 
-**Total indexed:** 347
+**Total indexed:** 348
 
 | Difficulty | Solved |
 |---|---:|
-| Easy | 106 |
+| Easy | 107 |
 | Medium | 188 |
 | Hard | 53 |
 
@@ -17,7 +17,7 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 | Topic | Problems |
 |---|---:|
 | [Array](leetcode-topics/array.md) | 198 |
-| [String](leetcode-topics/string.md) | 85 |
+| [String](leetcode-topics/string.md) | 86 |
 | [Math](leetcode-topics/math.md) | 63 |
 | [Hash Table](leetcode-topics/hash-table.md) | 61 |
 | [Dynamic Programming](leetcode-topics/dynamic-programming.md) | 58 |
