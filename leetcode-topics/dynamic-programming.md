@@ -1,6 +1,6 @@
 # Dynamic Programming
 
-**Problems solved:** 58
+**Problems solved:** 59
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -47,6 +47,7 @@
 | 2001 | [Jump Game VII](../leetcode-solutions/2001-jump-game-vii) | Medium |
 | 2002 | [Stone Game VIII](../leetcode-solutions/2002-stone-game-viii) | Hard |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](../leetcode-solutions/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) | Medium |
+| 2088 | [Count Fertile Pyramids in a Land](../leetcode-solutions/2088-count-fertile-pyramids-in-a-land) | Hard |
 | 2559 | [Maximum Number of Non-overlapping Palindrome Substrings](../leetcode-solutions/2559-maximum-number-of-non-overlapping-palindrome-substrings) | Hard |
 | 3470 | [Maximum Score From Grid Operations](../leetcode-solutions/3470-maximum-score-from-grid-operations) | Hard |
 | 3505 | [Minimum Operations to Make Elements Within K Subarrays Equal](../leetcode-solutions/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) | Hard |

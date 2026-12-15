@@ -1,6 +1,6 @@
 # Array
 
-**Problems solved:** 198
+**Problems solved:** 199
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -131,6 +131,7 @@
 | 2026 | [Merge Triplets to Form Target Triplet](../leetcode-solutions/2026-merge-triplets-to-form-target-triplet) | Medium |
 | 2043 | [Cyclically Rotating a Grid](../leetcode-solutions/2043-cyclically-rotating-a-grid) | Medium |
 | 2058 | [Concatenation of Array](../leetcode-solutions/2058-concatenation-of-array) | Easy |
+| 2088 | [Count Fertile Pyramids in a Land](../leetcode-solutions/2088-count-fertile-pyramids-in-a-land) | Hard |
 | 2089 | [Find Target Indices After Sorting Array](../leetcode-solutions/2089-find-target-indices-after-sorting-array) | Easy |
 | 2097 | [Valid Arrangement of Pairs](../leetcode-solutions/2097-valid-arrangement-of-pairs) | Hard |
 | 2099 | [Number of Strings That Appear as Substrings in Word](../leetcode-solutions/2099-number-of-strings-that-appear-as-substrings-in-word) | Easy |

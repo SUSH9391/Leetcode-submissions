@@ -1,12 +1,12 @@
 {
-  "total_indexed": 348,
+  "total_indexed": 349,
   "difficulty": {
     "Easy": 107,
     "Medium": 188,
-    "Hard": 53
+    "Hard": 54
   },
   "topics": {
-    "Array": 198,
+    "Array": 199,
     "Hash Table": 61,
     "Linked List": 14,
     "Math": 63,
@@ -16,7 +16,7 @@
     "Binary Search": 34,
     "Divide and Conquer": 11,
     "Two Pointers": 42,
-    "Dynamic Programming": 58,
+    "Dynamic Programming": 59,
     "Manacher": 1,
     "Greedy": 36,
     "Trie": 4,
@@ -28,7 +28,7 @@
     "Z Algorithm": 1,
     "Knuth\u2013Morris\u2013Pratt Algorithm": 1,
     "Boyer\u2013Moore String-Search Algorithm": 1,
-    "Matrix": 24,
+    "Matrix": 25,
     "Monotonic Stack": 7,
     "Simulation": 20,
     "Algorithm X": 1,

@@ -1,6 +1,6 @@
 # Matrix
 
-**Problems solved:** 24
+**Problems solved:** 25
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -23,6 +23,7 @@
 | 1507 | [Check if There is a Valid Path in a Grid](../leetcode-solutions/1507-check-if-there-is-a-valid-path-in-a-grid) | Medium |
 | 1663 | [Detect Cycles in 2D Grid](../leetcode-solutions/1663-detect-cycles-in-2d-grid) | Medium |
 | 2043 | [Cyclically Rotating a Grid](../leetcode-solutions/2043-cyclically-rotating-a-grid) | Medium |
+| 2088 | [Count Fertile Pyramids in a Land](../leetcode-solutions/2088-count-fertile-pyramids-in-a-land) | Hard |
 | 2160 | [Minimum Operations to Make a Uni-Value Grid](../leetcode-solutions/2160-minimum-operations-to-make-a-uni-value-grid) | Medium |
 | 2914 | [Find the Safest Path in a Grid](../leetcode-solutions/2914-find-the-safest-path-in-a-grid) | Medium |
 | 3470 | [Maximum Score From Grid Operations](../leetcode-solutions/3470-maximum-score-from-grid-operations) | Hard |
