@@ -1,6 +1,6 @@
 # Array
 
-**Problems solved:** 199
+**Problems solved:** 201
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -127,6 +127,7 @@
 | 1934 | [Evaluate the Bracket Pairs of a String](../leetcode-solutions/1934-evaluate-the-bracket-pairs-of-a-string) | Medium |
 | 1956 | [Maximum Element After Decreasing and Rearranging](../leetcode-solutions/1956-maximum-element-after-decreasing-and-rearranging) | Medium |
 | 1968 | [Maximum Building Height](../leetcode-solutions/1968-maximum-building-height) | Hard |
+| 1992 | [Find All Groups of Farmland](../leetcode-solutions/1992-find-all-groups-of-farmland) | Medium |
 | 2002 | [Stone Game VIII](../leetcode-solutions/2002-stone-game-viii) | Hard |
 | 2026 | [Merge Triplets to Form Target Triplet](../leetcode-solutions/2026-merge-triplets-to-form-target-triplet) | Medium |
 | 2043 | [Cyclically Rotating a Grid](../leetcode-solutions/2043-cyclically-rotating-a-grid) | Medium |
@@ -169,6 +170,7 @@
 | 3705 | [Find the Largest Almost Missing Integer](../leetcode-solutions/3705-find-the-largest-almost-missing-integer) | Easy |
 | 3732 | [Maximum Product of Three Elements After One Replacement](../leetcode-solutions/3732-maximum-product-of-three-elements-after-one-replacement) | Medium |
 | 3736 | [Minimum Moves to Equal Array Elements III](../leetcode-solutions/3736-minimum-moves-to-equal-array-elements-iii) | Easy |
+| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](../leetcode-solutions/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) | Medium |
 | 3762 | [Maximize the Minimum Game Score](../leetcode-solutions/3762-maximize-the-minimum-game-score) | Hard |
 | 3763 | [Separate Squares I](../leetcode-solutions/3763-separate-squares-i) | Medium |
 | 3781 | [Maximize the Distance Between Points on a Square](../leetcode-solutions/3781-maximize-the-distance-between-points-on-a-square) | Hard |

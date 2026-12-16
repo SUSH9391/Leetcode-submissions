@@ -1,6 +1,6 @@
 # Matrix
 
-**Problems solved:** 25
+**Problems solved:** 26
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -22,6 +22,7 @@
 | 1386 | [Shift 2D Grid](../leetcode-solutions/1386-shift-2d-grid) | Easy |
 | 1507 | [Check if There is a Valid Path in a Grid](../leetcode-solutions/1507-check-if-there-is-a-valid-path-in-a-grid) | Medium |
 | 1663 | [Detect Cycles in 2D Grid](../leetcode-solutions/1663-detect-cycles-in-2d-grid) | Medium |
+| 1992 | [Find All Groups of Farmland](../leetcode-solutions/1992-find-all-groups-of-farmland) | Medium |
 | 2043 | [Cyclically Rotating a Grid](../leetcode-solutions/2043-cyclically-rotating-a-grid) | Medium |
 | 2088 | [Count Fertile Pyramids in a Land](../leetcode-solutions/2088-count-fertile-pyramids-in-a-land) | Hard |
 | 2160 | [Minimum Operations to Make a Uni-Value Grid](../leetcode-solutions/2160-minimum-operations-to-make-a-uni-value-grid) | Medium |

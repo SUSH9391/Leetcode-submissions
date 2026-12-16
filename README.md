@@ -4,31 +4,31 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 
 ## Progress
 
-**Total indexed:** 349
+**Total indexed:** 351
 
 | Difficulty | Solved |
 |---|---:|
 | Easy | 107 |
-| Medium | 188 |
+| Medium | 190 |
 | Hard | 54 |
 
 ## Topics
 
 | Topic | Problems |
 |---|---:|
-| [Array](leetcode-topics/array.md) | 199 |
+| [Array](leetcode-topics/array.md) | 201 |
 | [String](leetcode-topics/string.md) | 86 |
 | [Math](leetcode-topics/math.md) | 63 |
 | [Hash Table](leetcode-topics/hash-table.md) | 61 |
-| [Dynamic Programming](leetcode-topics/dynamic-programming.md) | 59 |
+| [Dynamic Programming](leetcode-topics/dynamic-programming.md) | 60 |
 | [Sorting](leetcode-topics/sorting.md) | 47 |
 | [Two Pointers](leetcode-topics/two-pointers.md) | 42 |
-| [Depth-First Search](leetcode-topics/depth-first-search.md) | 36 |
+| [Depth-First Search](leetcode-topics/depth-first-search.md) | 37 |
 | [Greedy](leetcode-topics/greedy.md) | 36 |
 | [Binary Search](leetcode-topics/binary-search.md) | 34 |
-| [Breadth-First Search](leetcode-topics/breadth-first-search.md) | 31 |
+| [Breadth-First Search](leetcode-topics/breadth-first-search.md) | 32 |
 | [Stack](leetcode-topics/stack.md) | 29 |
-| [Matrix](leetcode-topics/matrix.md) | 25 |
+| [Matrix](leetcode-topics/matrix.md) | 26 |
 | [Heap (Priority Queue)](leetcode-topics/heap-priority-queue.md) | 20 |
 | [Simulation](leetcode-topics/simulation.md) | 20 |
 | [Tree](leetcode-topics/tree.md) | 18 |

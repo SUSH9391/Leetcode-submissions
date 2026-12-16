@@ -1,6 +1,6 @@
 # Breadth-First Search
 
-**Problems solved:** 31
+**Problems solved:** 32
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -31,6 +31,7 @@
 | 1447 | [Jump Game IV](../leetcode-solutions/1447-jump-game-iv) | Hard |
 | 1507 | [Check if There is a Valid Path in a Grid](../leetcode-solutions/1507-check-if-there-is-a-valid-path-in-a-grid) | Medium |
 | 1663 | [Detect Cycles in 2D Grid](../leetcode-solutions/1663-detect-cycles-in-2d-grid) | Medium |
+| 1992 | [Find All Groups of Farmland](../leetcode-solutions/1992-find-all-groups-of-farmland) | Medium |
 | 2582 | [Minimum Score of a Path Between Two Cities](../leetcode-solutions/2582-minimum-score-of-a-path-between-two-cities) | Medium |
 | 2793 | [Count the Number of Complete Components](../leetcode-solutions/2793-count-the-number-of-complete-components) | Medium |
 | 2914 | [Find the Safest Path in a Grid](../leetcode-solutions/2914-find-the-safest-path-in-a-grid) | Medium |

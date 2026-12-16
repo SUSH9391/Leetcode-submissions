@@ -1971,6 +1971,30 @@
       }
     ]
   },
+  "1992": {
+    "difficulty": "Medium",
+    "id": 1992,
+    "slug": "find-all-groups-of-farmland",
+    "title": "Find All Groups of Farmland",
+    "topics": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
+      },
+      {
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
+      },
+      {
+        "name": "Matrix",
+        "slug": "matrix"
+      }
+    ]
+  },
   "2": {
     "difficulty": "Medium",
     "id": 2,
@@ -4270,6 +4294,22 @@
       {
         "name": "Math",
         "slug": "math"
+      }
+    ]
+  },
+  "3738": {
+    "difficulty": "Medium",
+    "id": 3738,
+    "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+    "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+    "topics": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Dynamic Programming",
+        "slug": "dynamic-programming"
       }
     ]
   },

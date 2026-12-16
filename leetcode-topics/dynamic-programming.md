@@ -1,6 +1,6 @@
 # Dynamic Programming
 
-**Problems solved:** 59
+**Problems solved:** 60
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -53,6 +53,7 @@
 | 3505 | [Minimum Operations to Make Elements Within K Subarrays Equal](../leetcode-solutions/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) | Hard |
 | 3562 | [Maximum Score of Non-overlapping Intervals](../leetcode-solutions/3562-maximum-score-of-non-overlapping-intervals) | Hard |
 | 3608 | [Find the Number of Subsequences With Equal GCD](../leetcode-solutions/3608-find-the-number-of-subsequences-with-equal-gcd) | Hard |
+| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](../leetcode-solutions/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) | Medium |
 | 3831 | [Find X Value of Array I](../leetcode-solutions/3831-find-x-value-of-array-i) | Medium |
 | 3842 | [Number of Ways to Assign Edge Weights II](../leetcode-solutions/3842-number-of-ways-to-assign-edge-weights-ii) | Hard |
 | 3852 | [Path Existence Queries in a Graph II](../leetcode-solutions/3852-path-existence-queries-in-a-graph-ii) | Hard |
