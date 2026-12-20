@@ -1,6 +1,6 @@
 # Two Pointers
 
-**Problems solved:** 42
+**Problems solved:** 43
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -20,8 +20,8 @@
 | 141 | [Linked List Cycle](../leetcode-solutions/0141-linked-list-cycle) | Easy |
 | 143 | [Reorder List](../leetcode-solutions/0143-reorder-list) | Medium |
 | 151 | [Reverse Words in a String](../leetcode-solutions/0151-reverse-words-in-a-string) | Medium |
-| 167 | [Two Sum II - Input Array Is Sorted](../leetcode-solutions/0167-two-sum-ii---input-array-is-sorted) | Medium |
 | 167 | [Two Sum II - Input Array Is Sorted](../leetcode-solutions/0167-two-sum-ii-input-array-is-sorted) | Medium |
+| 167 | [Two Sum II - Input Array Is Sorted](../leetcode-solutions/0167-two-sum-ii---input-array-is-sorted) | Medium |
 | 234 | [Palindrome Linked List](../leetcode-solutions/0234-palindrome-linked-list) | Easy |
 | 283 | [Move Zeroes](../leetcode-solutions/0283-move-zeroes) | Easy |
 | 287 | [Find the Duplicate Number](../leetcode-solutions/0287-find-the-duplicate-number) | Medium |
@@ -36,6 +36,7 @@
 | 1385 | [Find the Distance Value Between Two Arrays](../leetcode-solutions/1385-find-the-distance-value-between-two-arrays) | Easy |
 | 1798 | [Max Number of K-Sum Pairs](../leetcode-solutions/1798-max-number-of-k-sum-pairs) | Medium |
 | 1894 | [Merge Strings Alternately](../leetcode-solutions/1894-merge-strings-alternately) | Easy |
+| 1961 | [Check If String Is a Prefix of Array](../leetcode-solutions/1961-check-if-string-is-a-prefix-of-array) | Easy |
 | 2216 | [Delete the Middle Node of a Linked List](../leetcode-solutions/2216-delete-the-middle-node-of-a-linked-list) | Medium |
 | 2236 | [Maximum Twin Sum of a Linked List](../leetcode-solutions/2236-maximum-twin-sum-of-a-linked-list) | Medium |
 | 2559 | [Maximum Number of Non-overlapping Palindrome Substrings](../leetcode-solutions/2559-maximum-number-of-non-overlapping-palindrome-substrings) | Hard |

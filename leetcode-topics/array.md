@@ -1,6 +1,6 @@
 # Array
 
-**Problems solved:** 201
+**Problems solved:** 202
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -48,8 +48,8 @@
 | 152 | [Maximum Product Subarray](../leetcode-solutions/0152-maximum-product-subarray) | Medium |
 | 153 | [Find Minimum in Rotated Sorted Array](../leetcode-solutions/0153-find-minimum-in-rotated-sorted-array) | Medium |
 | 154 | [Find Minimum in Rotated Sorted Array II](../leetcode-solutions/0154-find-minimum-in-rotated-sorted-array-ii) | Hard |
-| 167 | [Two Sum II - Input Array Is Sorted](../leetcode-solutions/0167-two-sum-ii---input-array-is-sorted) | Medium |
 | 167 | [Two Sum II - Input Array Is Sorted](../leetcode-solutions/0167-two-sum-ii-input-array-is-sorted) | Medium |
+| 167 | [Two Sum II - Input Array Is Sorted](../leetcode-solutions/0167-two-sum-ii---input-array-is-sorted) | Medium |
 | 169 | [Majority Element](../leetcode-solutions/0169-majority-element) | Easy |
 | 198 | [House Robber](../leetcode-solutions/0198-house-robber) | Medium |
 | 200 | [Number of Islands](../leetcode-solutions/0200-number-of-islands) | Medium |
@@ -126,6 +126,7 @@
 | 1882 | [Process Tasks Using Servers](../leetcode-solutions/1882-process-tasks-using-servers) | Medium |
 | 1934 | [Evaluate the Bracket Pairs of a String](../leetcode-solutions/1934-evaluate-the-bracket-pairs-of-a-string) | Medium |
 | 1956 | [Maximum Element After Decreasing and Rearranging](../leetcode-solutions/1956-maximum-element-after-decreasing-and-rearranging) | Medium |
+| 1961 | [Check If String Is a Prefix of Array](../leetcode-solutions/1961-check-if-string-is-a-prefix-of-array) | Easy |
 | 1968 | [Maximum Building Height](../leetcode-solutions/1968-maximum-building-height) | Hard |
 | 1992 | [Find All Groups of Farmland](../leetcode-solutions/1992-find-all-groups-of-farmland) | Medium |
 | 2002 | [Stone Game VIII](../leetcode-solutions/2002-stone-game-viii) | Hard |

@@ -1,6 +1,6 @@
 # Simulation
 
-**Problems solved:** 20
+**Problems solved:** 18
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -19,8 +19,6 @@
 | 2058 | [Concatenation of Array](../leetcode-solutions/2058-concatenation-of-array) | Easy |
 | 2295 | [Replace Elements in an Array](../leetcode-solutions/2295-replace-elements-in-an-array) | Medium |
 | 2639 | [Separate the Digits in an Array](../leetcode-solutions/2639-separate-the-digits-in-an-array) | Easy |
-| 3561 | [Resulting String After Adjacent Removals](../leetcode-solutions/3561-remove-methods-from-project) | Medium |
-| 3561 | [Resulting String After Adjacent Removals](../leetcode-solutions/3561-resulting-string-after-adjacent-removals) | Medium |
 | 3811 | [Reverse Degree of a String](../leetcode-solutions/3811-reverse-degree-of-a-string) | Easy |
 | 4216 | [Weighted Word Mapping](../leetcode-solutions/4216-weighted-word-mapping) | Easy |
 | 4242 | [Sum of GCD of Formed Pairs](../leetcode-solutions/4242-sum-of-gcd-of-formed-pairs) | Medium |

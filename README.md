@@ -4,11 +4,11 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 
 ## Progress
 
-**Total indexed:** 351
+**Total indexed:** 352
 
 | Difficulty | Solved |
 |---|---:|
-| Easy | 107 |
+| Easy | 108 |
 | Medium | 190 |
 | Hard | 54 |
 
@@ -16,25 +16,25 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 
 | Topic | Problems |
 |---|---:|
-| [Array](leetcode-topics/array.md) | 201 |
-| [String](leetcode-topics/string.md) | 86 |
+| [Array](leetcode-topics/array.md) | 202 |
+| [String](leetcode-topics/string.md) | 85 |
 | [Math](leetcode-topics/math.md) | 63 |
 | [Hash Table](leetcode-topics/hash-table.md) | 61 |
 | [Dynamic Programming](leetcode-topics/dynamic-programming.md) | 60 |
 | [Sorting](leetcode-topics/sorting.md) | 47 |
-| [Two Pointers](leetcode-topics/two-pointers.md) | 42 |
-| [Depth-First Search](leetcode-topics/depth-first-search.md) | 37 |
+| [Two Pointers](leetcode-topics/two-pointers.md) | 43 |
+| [Depth-First Search](leetcode-topics/depth-first-search.md) | 39 |
 | [Greedy](leetcode-topics/greedy.md) | 36 |
 | [Binary Search](leetcode-topics/binary-search.md) | 34 |
-| [Breadth-First Search](leetcode-topics/breadth-first-search.md) | 32 |
-| [Stack](leetcode-topics/stack.md) | 29 |
+| [Breadth-First Search](leetcode-topics/breadth-first-search.md) | 34 |
+| [Stack](leetcode-topics/stack.md) | 27 |
 | [Matrix](leetcode-topics/matrix.md) | 26 |
 | [Heap (Priority Queue)](leetcode-topics/heap-priority-queue.md) | 20 |
-| [Simulation](leetcode-topics/simulation.md) | 20 |
+| [Graph Theory](leetcode-topics/graph-theory.md) | 18 |
+| [Simulation](leetcode-topics/simulation.md) | 18 |
 | [Tree](leetcode-topics/tree.md) | 18 |
 | [Bit Manipulation](leetcode-topics/bit-manipulation.md) | 17 |
 | [Binary Tree](leetcode-topics/binary-tree.md) | 16 |
-| [Graph Theory](leetcode-topics/graph-theory.md) | 16 |
 | [Prefix Sum](leetcode-topics/prefix-sum.md) | 16 |
 | [Union-Find](leetcode-topics/union-find.md) | 16 |
 | [Linked List](leetcode-topics/linked-list.md) | 14 |

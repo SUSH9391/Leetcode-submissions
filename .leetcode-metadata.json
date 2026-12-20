@@ -1911,6 +1911,26 @@
       }
     ]
   },
+  "1961": {
+    "difficulty": "Easy",
+    "id": 1961,
+    "slug": "check-if-string-is-a-prefix-of-array",
+    "title": "Check If String Is a Prefix of Array",
+    "topics": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Two Pointers",
+        "slug": "two-pointers"
+      },
+      {
+        "name": "String",
+        "slug": "string"
+      }
+    ]
+  },
   "1968": {
     "difficulty": "Hard",
     "id": 1840,
@@ -4039,21 +4059,21 @@
   },
   "3561": {
     "difficulty": "Medium",
-    "id": 3561,
-    "slug": "resulting-string-after-adjacent-removals",
-    "title": "Resulting String After Adjacent Removals",
+    "id": 3310,
+    "slug": "remove-methods-from-project",
+    "title": "Remove Methods From Project",
     "topics": [
       {
-        "name": "String",
-        "slug": "string"
+        "name": "Depth-First Search",
+        "slug": "depth-first-search"
       },
       {
-        "name": "Stack",
-        "slug": "stack"
+        "name": "Breadth-First Search",
+        "slug": "breadth-first-search"
       },
       {
-        "name": "Simulation",
-        "slug": "simulation"
+        "name": "Graph Theory",
+        "slug": "graph"
       }
     ]
   },

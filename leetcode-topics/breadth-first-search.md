@@ -1,6 +1,6 @@
 # Breadth-First Search
 
-**Problems solved:** 32
+**Problems solved:** 34
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -36,3 +36,5 @@
 | 2793 | [Count the Number of Complete Components](../leetcode-solutions/2793-count-the-number-of-complete-components) | Medium |
 | 2914 | [Find the Safest Path in a Grid](../leetcode-solutions/2914-find-the-safest-path-in-a-grid) | Medium |
 | 3558 | [Find a Safe Walk Through a Grid](../leetcode-solutions/3558-find-a-safe-walk-through-a-grid) | Medium |
+| 3561 | [Remove Methods From Project](../leetcode-solutions/3561-resulting-string-after-adjacent-removals) | Medium |
+| 3561 | [Remove Methods From Project](../leetcode-solutions/3561-remove-methods-from-project) | Medium |

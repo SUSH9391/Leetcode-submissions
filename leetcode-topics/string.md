@@ -1,6 +1,6 @@
 # String
 
-**Problems solved:** 86
+**Problems solved:** 85
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -62,6 +62,7 @@
 | 1844 | [Replace All Digits with Characters](../leetcode-solutions/1844-replace-all-digits-with-characters) | Easy |
 | 1894 | [Merge Strings Alternately](../leetcode-solutions/1894-merge-strings-alternately) | Easy |
 | 1934 | [Evaluate the Bracket Pairs of a String](../leetcode-solutions/1934-evaluate-the-bracket-pairs-of-a-string) | Medium |
+| 1961 | [Check If String Is a Prefix of Array](../leetcode-solutions/1961-check-if-string-is-a-prefix-of-array) | Easy |
 | 2001 | [Jump Game VII](../leetcode-solutions/2001-jump-game-vii) | Medium |
 | 2021 | [Remove All Occurrences of a Substring](../leetcode-solutions/2021-remove-all-occurrences-of-a-substring) | Medium |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](../leetcode-solutions/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) | Medium |
@@ -74,8 +75,6 @@
 | 3276 | [Minimum Number of Pushes to Type Word II](../leetcode-solutions/3276-minimum-number-of-pushes-to-type-word-ii) | Medium |
 | 3329 | [Find the Length of the Longest Common Prefix](../leetcode-solutions/3329-find-the-length-of-the-longest-common-prefix) | Medium |
 | 3376 | [Longest Common Suffix Queries](../leetcode-solutions/3376-longest-common-suffix-queries) | Hard |
-| 3561 | [Resulting String After Adjacent Removals](../leetcode-solutions/3561-remove-methods-from-project) | Medium |
-| 3561 | [Resulting String After Adjacent Removals](../leetcode-solutions/3561-resulting-string-after-adjacent-removals) | Medium |
 | 3617 | [Find the Original Typed String I](../leetcode-solutions/3617-find-the-original-typed-string-i) | Easy |
 | 3804 | [Maximize Active Section with Trade II](../leetcode-solutions/3804-maximize-active-section-with-trade-ii) | Hard |
 | 3805 | [Maximize Active Section with Trade I](../leetcode-solutions/3805-maximize-active-section-with-trade-i) | Medium |

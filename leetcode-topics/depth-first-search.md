@@ -1,6 +1,6 @@
 # Depth-First Search
 
-**Problems solved:** 37
+**Problems solved:** 39
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -39,5 +39,7 @@
 | 2097 | [Valid Arrangement of Pairs](../leetcode-solutions/2097-valid-arrangement-of-pairs) | Hard |
 | 2582 | [Minimum Score of a Path Between Two Cities](../leetcode-solutions/2582-minimum-score-of-a-path-between-two-cities) | Medium |
 | 2793 | [Count the Number of Complete Components](../leetcode-solutions/2793-count-the-number-of-complete-components) | Medium |
+| 3561 | [Remove Methods From Project](../leetcode-solutions/3561-resulting-string-after-adjacent-removals) | Medium |
+| 3561 | [Remove Methods From Project](../leetcode-solutions/3561-remove-methods-from-project) | Medium |
 | 3842 | [Number of Ways to Assign Edge Weights II](../leetcode-solutions/3842-number-of-ways-to-assign-edge-weights-ii) | Hard |
 | 3875 | [Maximum Good Subtree Score](../leetcode-solutions/3875-maximum-good-subtree-score) | Hard |
