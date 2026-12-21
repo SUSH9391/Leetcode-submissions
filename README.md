@@ -4,19 +4,19 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 
 ## Progress
 
-**Total indexed:** 352
+**Total indexed:** 353
 
 | Difficulty | Solved |
 |---|---:|
 | Easy | 108 |
-| Medium | 190 |
+| Medium | 191 |
 | Hard | 54 |
 
 ## Topics
 
 | Topic | Problems |
 |---|---:|
-| [Array](leetcode-topics/array.md) | 202 |
+| [Array](leetcode-topics/array.md) | 203 |
 | [String](leetcode-topics/string.md) | 85 |
 | [Math](leetcode-topics/math.md) | 63 |
 | [Hash Table](leetcode-topics/hash-table.md) | 61 |
@@ -27,7 +27,7 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 | [Greedy](leetcode-topics/greedy.md) | 36 |
 | [Binary Search](leetcode-topics/binary-search.md) | 34 |
 | [Breadth-First Search](leetcode-topics/breadth-first-search.md) | 34 |
-| [Stack](leetcode-topics/stack.md) | 27 |
+| [Stack](leetcode-topics/stack.md) | 28 |
 | [Matrix](leetcode-topics/matrix.md) | 26 |
 | [Heap (Priority Queue)](leetcode-topics/heap-priority-queue.md) | 20 |
 | [Graph Theory](leetcode-topics/graph-theory.md) | 18 |
@@ -45,7 +45,7 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 | [Divide and Conquer](leetcode-topics/divide-and-conquer.md) | 11 |
 | [Bracket Sequences](leetcode-topics/bracket-sequences.md) | 10 |
 | [Number Theory](leetcode-topics/number-theory.md) | 9 |
-| [Monotonic Stack](leetcode-topics/monotonic-stack.md) | 7 |
+| [Monotonic Stack](leetcode-topics/monotonic-stack.md) | 8 |
 | [Recursion](leetcode-topics/recursion.md) | 7 |
 | [Combinatorics](leetcode-topics/combinatorics.md) | 6 |
 | [Segment Tree](leetcode-topics/segment-tree.md) | 6 |

@@ -1,12 +1,12 @@
 {
-  "total_indexed": 352,
+  "total_indexed": 353,
   "difficulty": {
     "Easy": 108,
-    "Medium": 190,
+    "Medium": 191,
     "Hard": 54
   },
   "topics": {
-    "Array": 202,
+    "Array": 203,
     "Hash Table": 61,
     "Linked List": 14,
     "Math": 63,
@@ -22,14 +22,14 @@
     "Trie": 4,
     "Sorting": 47,
     "Backtracking": 12,
-    "Stack": 27,
+    "Stack": 28,
     "Bracket Sequences": 10,
     "String Matching": 3,
     "Z Algorithm": 1,
     "Knuth\u2013Morris\u2013Pratt Algorithm": 1,
     "Boyer\u2013Moore String-Search Algorithm": 1,
     "Matrix": 26,
-    "Monotonic Stack": 7,
+    "Monotonic Stack": 8,
     "Simulation": 18,
     "Algorithm X": 1,
     "Quicksort": 1,

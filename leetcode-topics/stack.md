@@ -1,6 +1,6 @@
 # Stack
 
-**Problems solved:** 27
+**Problems solved:** 28
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -29,5 +29,6 @@
 | 1737 | [Maximum Nesting Depth of the Parentheses](../leetcode-solutions/1737-maximum-nesting-depth-of-the-parentheses) | Easy |
 | 1756 | [Minimum Deletions to Make String Balanced](../leetcode-solutions/1756-minimum-deletions-to-make-string-balanced) | Medium |
 | 2021 | [Remove All Occurrences of a Substring](../leetcode-solutions/2021-remove-all-occurrences-of-a-substring) | Medium |
+| 2104 | [Sum of Subarray Ranges](../leetcode-solutions/2104-sum-of-subarray-ranges) | Medium |
 | 2236 | [Maximum Twin Sum of a Linked List](../leetcode-solutions/2236-maximum-twin-sum-of-a-linked-list) | Medium |
 | 4382 | [Count Robot Groups](../leetcode-solutions/4382-count-robot-groups) | Medium |

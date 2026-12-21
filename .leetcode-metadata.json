@@ -2427,6 +2427,26 @@
       }
     ]
   },
+  "2104": {
+    "difficulty": "Medium",
+    "id": 2104,
+    "slug": "sum-of-subarray-ranges",
+    "title": "Sum of Subarray Ranges",
+    "topics": [
+      {
+        "name": "Array",
+        "slug": "array"
+      },
+      {
+        "name": "Stack",
+        "slug": "stack"
+      },
+      {
+        "name": "Monotonic Stack",
+        "slug": "monotonic-stack"
+      }
+    ]
+  },
   "2106": {
     "difficulty": "Easy",
     "id": 1979,

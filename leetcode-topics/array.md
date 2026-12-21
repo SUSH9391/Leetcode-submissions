@@ -1,6 +1,6 @@
 # Array
 
-**Problems solved:** 202
+**Problems solved:** 203
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -137,6 +137,7 @@
 | 2089 | [Find Target Indices After Sorting Array](../leetcode-solutions/2089-find-target-indices-after-sorting-array) | Easy |
 | 2097 | [Valid Arrangement of Pairs](../leetcode-solutions/2097-valid-arrangement-of-pairs) | Hard |
 | 2099 | [Number of Strings That Appear as Substrings in Word](../leetcode-solutions/2099-number-of-strings-that-appear-as-substrings-in-word) | Easy |
+| 2104 | [Sum of Subarray Ranges](../leetcode-solutions/2104-sum-of-subarray-ranges) | Medium |
 | 2106 | [Find Greatest Common Divisor of Array](../leetcode-solutions/2106-find-greatest-common-divisor-of-array) | Easy |
 | 2156 | [Stone Game IX](../leetcode-solutions/2156-stone-game-ix) | Medium |
 | 2160 | [Minimum Operations to Make a Uni-Value Grid](../leetcode-solutions/2160-minimum-operations-to-make-a-uni-value-grid) | Medium |
