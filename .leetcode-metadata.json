@@ -3565,6 +3565,22 @@
       }
     ]
   },
+  "319": {
+    "difficulty": "Medium",
+    "id": 319,
+    "slug": "bulb-switcher",
+    "title": "Bulb Switcher",
+    "topics": [
+      {
+        "name": "Math",
+        "slug": "math"
+      },
+      {
+        "name": "Brainteaser",
+        "slug": "brainteaser"
+      }
+    ]
+  },
   "32": {
     "difficulty": "Hard",
     "id": 32,

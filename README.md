@@ -4,12 +4,12 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 
 ## Progress
 
-**Total indexed:** 353
+**Total indexed:** 354
 
 | Difficulty | Solved |
 |---|---:|
 | Easy | 108 |
-| Medium | 191 |
+| Medium | 192 |
 | Hard | 54 |
 
 ## Topics
@@ -18,7 +18,7 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 |---|---:|
 | [Array](leetcode-topics/array.md) | 203 |
 | [String](leetcode-topics/string.md) | 85 |
-| [Math](leetcode-topics/math.md) | 63 |
+| [Math](leetcode-topics/math.md) | 64 |
 | [Hash Table](leetcode-topics/hash-table.md) | 61 |
 | [Dynamic Programming](leetcode-topics/dynamic-programming.md) | 60 |
 | [Sorting](leetcode-topics/sorting.md) | 47 |
@@ -86,6 +86,7 @@ Automatically synced from LeetCode and organized by LeetCode topic.
 | [Bitmask](leetcode-topics/bitmask.md) | 1 |
 | [Borůvka's Algorithm](leetcode-topics/bor-vka-s-algorithm.md) | 1 |
 | [Boyer–Moore String-Search Algorithm](leetcode-topics/boyer-moore-string-search-algorithm.md) | 1 |
+| [Brainteaser](leetcode-topics/brainteaser.md) | 1 |
 | [Brute-Force Search](leetcode-topics/brute-force-search.md) | 1 |
 | [Bucket Sort](leetcode-topics/bucket-sort.md) | 1 |
 | [Complete Knapsack](leetcode-topics/complete-knapsack.md) | 1 |

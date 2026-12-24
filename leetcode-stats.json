@@ -1,15 +1,15 @@
 {
-  "total_indexed": 353,
+  "total_indexed": 354,
   "difficulty": {
     "Easy": 108,
-    "Medium": 191,
+    "Medium": 192,
     "Hard": 54
   },
   "topics": {
     "Array": 203,
     "Hash Table": 61,
     "Linked List": 14,
-    "Math": 63,
+    "Math": 64,
     "Recursion": 7,
     "String": 85,
     "Sliding Window": 14,
@@ -69,6 +69,7 @@
     "Pigeonhole Principle": 1,
     "Data Stream": 2,
     "Longest Increasing Subsequence": 2,
+    "Brainteaser": 1,
     "Knapsack Problem": 3,
     "Complete Knapsack": 1,
     "Eulerian Circuit": 2,

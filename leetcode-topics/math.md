@@ -1,6 +1,6 @@
 # Math
 
-**Problems solved:** 63
+**Problems solved:** 64
 
 | # | Problem | Difficulty |
 |---:|---|---|
@@ -18,6 +18,7 @@
 | 150 | [Evaluate Reverse Polish Notation](../leetcode-solutions/0150-evaluate-reverse-polish-notation) | Medium |
 | 204 | [Count Primes](../leetcode-solutions/0204-count-primes) | Medium |
 | 258 | [Add Digits](../leetcode-solutions/0258-add-digits) | Easy |
+| 319 | [Bulb Switcher](../leetcode-solutions/0319-bulb-switcher) | Medium |
 | 396 | [Rotate Function](../leetcode-solutions/0396-rotate-function) | Medium |
 | 412 | [Fizz Buzz](../leetcode-solutions/0412-fizz-buzz) | Easy |
 | 462 | [Minimum Moves to Equal Array Elements II](../leetcode-solutions/0462-minimum-moves-to-equal-array-elements-ii) | Medium |
